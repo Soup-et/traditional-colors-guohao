@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "多标签话语编码",
+  "description": "一条话语证据可多码；不同编码者分别记录，最终码标 is_final。",
+  "type": "object",
+  "x-table": "case_discourse_codes",
+  "x-layer": "meaning",
+  "x-primary-key": [
+    "discourse_code_id"
+  ],
+  "required": [
+    "discourse_code_id",
+    "discourse_evidence_id",
+    "code",
+    "coder_id",
+    "is_final"
+  ],
+  "properties": {
+    "discourse_code_id": {
+      "type": "string",
+      "description": "话语编码 ID",
+      "pattern": "^DC-[0-9]{4}$"
+    },
+    "discourse_evidence_id": {
+      "type": "string",
+      "description": "话语证据 ID",
+      "pattern": "^DE-[0-9]{4}$"
+    },
+    "code": {
+      "type": "string",
+      "description": "话语码",
+      "enum": [
+        "direct_naming",
+        "natural_imagery",
+        "material_craft",
+        "cultural_reference",
+        "emotional_atmosphere",
+        "other"
+      ]
+    },
+    "coder_id": {
+      "type": "string",
+      "description": "编码人 ID"
+    },
+    "is_final": {
+      "type": "boolean",
+      "description": "是否裁决后的最终码"
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

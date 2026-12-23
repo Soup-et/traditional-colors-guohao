@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "取色与稳健性运行审计",
+  "description": "每次基线、扰动或敏感性运行的版本、哈希与状态。",
+  "type": "object",
+  "x-table": "analysis_runs",
+  "x-layer": "color",
+  "x-primary-key": [
+    "run_id"
+  ],
+  "required": [
+    "run_id",
+    "run_role",
+    "perturbation_type",
+    "config_hash",
+    "protocol_version",
+    "code_version",
+    "library_versions_json",
+    "input_manifest_sha256",
+    "random_seed",
+    "started_at",
+    "status"
+  ],
+  "properties": {
+    "run_id": {
+      "type": "string",
+      "description": "运行 ID",
+      "pattern": "^RUN-[A-Z0-9][A-Z0-9_-]*$"
+    },
+    "run_role": {
+      "type": "string",
+      "description": "运行角色",
+      "enum": [
+        "baseline",
+        "robustness",
+        "sensitivity",
+        "pilot_test"
+      ]
+    },
+    "perturbation_type": {
+      "type": "string",
+      "description": "扰动类型",
+      "enum": [
+        "none",
+        "roi",
+        "clustering",
+        "compression",
+        "scaling"
+      ]
+    },
+    "perturbation_variant": {
+      "type": "string",
+      "description": "扰动变体名"
+    },
+    "config_hash": {
+      "type": "string",
+      "description": "配置 SHA-256",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "protocol_version": {
+      "type": "string",
+      "description": "口径版本",
+      "minLength": 1
+    },
+    "code_version": {
+      "type": "string",
+      "description": "代码版本或提交哈希",
+      "minLength": 1
+    },
+    "library_versions_json": {
+      "type": "object",
+      "description": "依赖库版本字典"
+    },
+    "input_manifest_sha256": {
+      "type": "string",
+      "description": "输入清单 SHA-256",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "random_seed": {
+      "type": "integer",
+      "description": "随机种子"
+    },
+    "started_at": {
+      "type": "string",
+      "description": "开始时间",
+      "format": "date-time"
+    },
+    "finished_at": {
+      "type": "string",
+      "description": "结束时间",
+      "format": "date-time"
+    },
+    "status": {
+      "type": "string",
+      "description": "运行状态",
+      "enum": [
+        "success",
+        "partial",
+        "failed",
+        "skipped"
+      ]
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

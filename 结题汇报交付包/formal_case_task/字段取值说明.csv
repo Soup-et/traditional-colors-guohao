@@ -1,0 +1,19 @@
+﻿字段,是否必填,取值 / 格式,说明,示例
+candidate_id,必填,CAND-YYYYMMDD-01,提交者自编；不要占用 CASE 编号,CAND-20261223-01
+color_name_id,必填,CN01–CN06,对照任务书色名表,CN02
+category,必填,phone_case / hanfu / milk_tea_packaging,必须用英文枚举，不要写“手机壳”,phone_case
+brand,必填,品牌名,以页面品牌为准,猿气
+product_name,必填,商品名（不含色名也可）,不要只写系列名,iPhone 14系列 MagSafe磁吸 水墨系列 苹果保护壳
+color_variant_text,必填,页面原文,保留原文，不改写,竹青
+listing_title_raw,必填,完整商品标题原文,从页面复制,猿气 iPhone 14系列 MagSafe磁吸 水墨系列 苹果保护壳 竹青 iPhone 14 Pro
+platform,必填,平台名,九机 / 天猫 / 京东 / 品牌官网等,九机
+product_url,必填,http(s) URL,公开可访问,https://www.9ji.com/product/191389
+source_type,必填,product_page / brand_official_page / package_photo / other,零售页填 product_page；品牌官方页才填 brand_official_page,product_page
+evidence_level,必填,explicit_product_text / official_brand_color_name,正式案例只收这两类；不要填 researcher_visual_assignment,explicit_product_text
+source_field,必填,title / detail_text / package_text / brand_color_chart / image_text / other,色名出现在页面哪个位置,title
+title_main_image_match,必填,yes / no / uncertain,主图是否对应同一颜色款；拿不准填 uncertain,yes
+snapshot_file,必填,相对路径,指向完整页面快照,CAND-20261223-01/snapshot.html
+image_file,必填,相对路径,指向原始主图,CAND-20261223-01/main.jpg
+notes,选填,短文本,写清不确定处；不要写结论,示例行：对应正式案例 CASE-0001；提交前删除或替换
+submitted_by,必填,姓名或昵称,便于退回修改,张三
+submitted_at,必填,ISO 日期时间（带时区）,例如 2026-12-24T18:00:00+08:00,2026-12-24T18:00:00+08:00

@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "案例扰动稳定性指标",
+  "description": "每个案例每个扰动变体相对基线的 ΔE00 与占比变化。",
+  "type": "object",
+  "x-table": "stability_metrics",
+  "x-layer": "color",
+  "x-primary-key": [
+    "stability_id"
+  ],
+  "required": [
+    "stability_id",
+    "baseline_run_id",
+    "variant_run_id",
+    "case_id",
+    "perturbation_type",
+    "perturbation_variant",
+    "baseline_primary_hex_srgb",
+    "baseline_proportion",
+    "status"
+  ],
+  "properties": {
+    "stability_id": {
+      "type": "string",
+      "description": "稳定性指标 ID",
+      "pattern": "^STB-[0-9]{6}$"
+    },
+    "baseline_run_id": {
+      "type": "string",
+      "description": "基线运行 ID",
+      "pattern": "^RUN-[A-Z0-9][A-Z0-9_-]*$"
+    },
+    "variant_run_id": {
+      "type": "string",
+      "description": "扰动运行 ID",
+      "pattern": "^RUN-[A-Z0-9][A-Z0-9_-]*$"
+    },
+    "case_id": {
+      "type": "string",
+      "description": "案例 ID",
+      "pattern": "^CASE-[0-9]{4}$"
+    },
+    "perturbation_type": {
+      "type": "string",
+      "description": "扰动类型",
+      "enum": [
+        "roi",
+        "clustering",
+        "compression",
+        "scaling"
+      ]
+    },
+    "perturbation_variant": {
+      "type": "string",
+      "description": "扰动参数变体",
+      "minLength": 1
+    },
+    "baseline_primary_hex_srgb": {
+      "type": "string",
+      "description": "基线主色 HEX",
+      "pattern": "^#[0-9A-F]{6}$"
+    },
+    "matched_cluster_id": {
+      "type": "string",
+      "description": "与基线主色最近的簇 ID",
+      "pattern": "^CL-[0-9]{6}$"
+    },
+    "matched_hex_srgb": {
+      "type": "string",
+      "description": "匹配簇 HEX",
+      "pattern": "^#[0-9A-F]{6}$"
+    },
+    "deltaE00_vs_baseline": {
+      "type": "number",
+      "description": "匹配簇对基线主色的 ΔE00",
+      "minimum": 0
+    },
+    "baseline_proportion": {
+      "type": "number",
+      "description": "基线主色占比",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "variant_proportion": {
+      "type": "number",
+      "description": "匹配簇在变体中的占比",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "proportion_change_pp": {
+      "type": "number",
+      "description": "占比变化（百分点）"
+    },
+    "status": {
+      "type": "string",
+      "description": "变体指标状态",
+      "enum": [
+        "valid",
+        "invalid_empty_roi",
+        "missing_cluster",
+        "skipped"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

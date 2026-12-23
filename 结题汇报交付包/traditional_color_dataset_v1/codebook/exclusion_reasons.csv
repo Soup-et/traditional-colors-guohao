@@ -1,0 +1,10 @@
+code,label_zh,definition,stage
+duplicate_case,重复案例,同一品牌同款同色已记录，仅保留一条,case_dedupe
+no_color_name_evidence,无明示色名证据,未达到核心色名证据等级,screening
+non_color_sense,非颜色义,色名在语境中不是颜色义,screening
+wrong_category,品类不符,不属于三个目标品类,screening
+image_insufficient,图片不足,无足够清晰的主色图或图片信息不足,screening
+roi_unusable,ROI不可用,遮挡、过曝或分辨率不足等导致无法可靠取色,roi
+product_unavailable,商品不可访问,链接失效或页面不可核验,screening
+outside_scope,超出范围,不属于六个色名或研究范围,screening
+other,其他,其他原因，需在 notes 说明,any

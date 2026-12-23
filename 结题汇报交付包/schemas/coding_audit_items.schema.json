@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "双编码复核项",
+  "description": "20%–30% 样本的第二编码者独立复核记录。",
+  "type": "object",
+  "x-table": "coding_audit_items",
+  "x-layer": "meaning",
+  "x-primary-key": [
+    "audit_item_id"
+  ],
+  "required": [
+    "audit_item_id",
+    "code_system",
+    "target_table",
+    "target_id",
+    "coder_primary",
+    "code_primary",
+    "coder_second",
+    "code_second",
+    "match",
+    "status"
+  ],
+  "properties": {
+    "audit_item_id": {
+      "type": "string",
+      "description": "复核 ID",
+      "pattern": "^AUD-[0-9]{4}$"
+    },
+    "code_system": {
+      "type": "string",
+      "description": "编码系统",
+      "enum": [
+        "literature_evidence_level",
+        "case_name_evidence_level",
+        "position_code",
+        "design_role",
+        "discourse_code",
+        "palette_type"
+      ]
+    },
+    "target_table": {
+      "type": "string",
+      "description": "目标表",
+      "enum": [
+        "literature_evidence",
+        "case_name_evidence",
+        "rois",
+        "discourse_evidence",
+        "case_discourse_codes",
+        "palette_assessments"
+      ]
+    },
+    "target_id": {
+      "type": "string",
+      "description": "目标记录 ID",
+      "minLength": 1
+    },
+    "coder_primary": {
+      "type": "string",
+      "description": "第一编码者 ID"
+    },
+    "code_primary": {
+      "type": "string",
+      "description": "第一编码",
+      "minLength": 1
+    },
+    "coder_second": {
+      "type": "string",
+      "description": "第二编码者 ID"
+    },
+    "code_second": {
+      "type": "string",
+      "description": "第二编码",
+      "minLength": 1
+    },
+    "match": {
+      "type": "boolean",
+      "description": "是否一致"
+    },
+    "adjudicated_code": {
+      "type": "string",
+      "description": "裁决码"
+    },
+    "status": {
+      "type": "string",
+      "description": "复核状态",
+      "enum": [
+        "pending",
+        "agreed",
+        "adjudicated"
+      ]
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

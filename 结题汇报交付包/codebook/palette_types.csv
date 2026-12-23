@@ -1,0 +1,8 @@
+code,label_zh,definition
+monochromatic,单色配色,主要由同一色相或近同色构成
+analogous,近似色配色,以相邻色相为主
+contrast,对比色配色,具有明显对比或互补色相
+neutral_with_accent,中性色加点缀,中性基底加小面积强调色
+multicolor,多色配色,多色相且无单一主导关系
+other,其他,其他配色结构
+uncertain,不确定,无法可靠判断

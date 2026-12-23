@@ -1,0 +1,6 @@
+code,label_zh,definition
+background,背景/底色,大面积基底或背景色
+main,主色,面积最大或主导视觉的主要颜色
+secondary,辅色,支撑主色的次级色块
+accent,点缀,小面积强调或细节色
+unassigned,未分配,功能角色不明确或无法判断

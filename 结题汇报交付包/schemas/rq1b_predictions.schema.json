@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RQ1b 留一商品组逐案例预测",
+  "description": "查询色为基线案例主色；预测为最近训练 medoid；只统计可完整评估案例。",
+  "type": "object",
+  "x-table": "rq1b_predictions",
+  "x-layer": "color",
+  "x-primary-key": [
+    "prediction_id"
+  ],
+  "required": [
+    "prediction_id",
+    "fold_id",
+    "case_id",
+    "true_color_name_id",
+    "training_complete",
+    "is_primary_evaluable",
+    "status"
+  ],
+  "properties": {
+    "prediction_id": {
+      "type": "string",
+      "description": "预测 ID",
+      "pattern": "^LOO-[0-9]{6}$"
+    },
+    "fold_id": {
+      "type": "string",
+      "description": "折 ID",
+      "pattern": "^FOLD-[0-9]{4}$"
+    },
+    "case_id": {
+      "type": "string",
+      "description": "留出案例 ID",
+      "pattern": "^CASE-[0-9]{4}$"
+    },
+    "true_color_name_id": {
+      "type": "string",
+      "description": "真实色名",
+      "enum": [
+        "CN01",
+        "CN02",
+        "CN03",
+        "CN04",
+        "CN05",
+        "CN06"
+      ]
+    },
+    "predicted_color_name_id": {
+      "type": "string",
+      "description": "预测色名",
+      "enum": [
+        "CN01",
+        "CN02",
+        "CN03",
+        "CN04",
+        "CN05",
+        "CN06"
+      ]
+    },
+    "predicted_medoid_case_id": {
+      "type": "string",
+      "description": "预测 medoid 的真实案例 ID",
+      "pattern": "^CASE-[0-9]{4}$"
+    },
+    "distance_to_predicted_medoid_deltaE00": {
+      "type": "number",
+      "description": "查询色到预测 medoid 的 ΔE00",
+      "minimum": 0
+    },
+    "training_complete": {
+      "type": "boolean",
+      "description": "训练集是否含全部六个色名"
+    },
+    "is_primary_evaluable": {
+      "type": "boolean",
+      "description": "是否进入完整 6x6 主混淆矩阵"
+    },
+    "status": {
+      "type": "string",
+      "description": "预测状态",
+      "enum": [
+        "valid_complete",
+        "prediction_incomplete_training",
+        "not_predictable"
+      ]
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注，包括距离并列"
+    }
+  },
+  "additionalProperties": false
+}

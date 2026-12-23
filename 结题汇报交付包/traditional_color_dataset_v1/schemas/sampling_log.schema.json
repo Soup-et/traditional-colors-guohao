@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "检索与筛选日志",
+  "description": "检索、筛选、补采、纳入/排除与缺格记录；CSV 模板见项目根 sampling_log.csv。",
+  "type": "object",
+  "x-table": "sampling_log",
+  "x-layer": "sampling",
+  "x-primary-key": [
+    "log_id"
+  ],
+  "required": [
+    "log_id",
+    "logged_at",
+    "event_type",
+    "operator_id"
+  ],
+  "properties": {
+    "log_id": {
+      "type": "string",
+      "description": "日志 ID",
+      "pattern": "^LOG-[0-9]{4}$"
+    },
+    "logged_at": {
+      "type": "string",
+      "description": "记录时间",
+      "format": "date-time"
+    },
+    "event_type": {
+      "type": "string",
+      "description": "事件类型",
+      "enum": [
+        "search_run",
+        "candidate_screened",
+        "gap_recorded",
+        "case_included",
+        "case_excluded"
+      ]
+    },
+    "search_id": {
+      "type": "string",
+      "description": "检索批次 ID",
+      "pattern": "^SRCH-[0-9]{4}$"
+    },
+    "platform": {
+      "type": "string",
+      "description": "平台"
+    },
+    "category": {
+      "type": "string",
+      "description": "品类",
+      "enum": [
+        "phone_case",
+        "hanfu",
+        "milk_tea_packaging"
+      ]
+    },
+    "color_name_id": {
+      "type": "string",
+      "description": "色名",
+      "enum": [
+        "CN01",
+        "CN02",
+        "CN03",
+        "CN04",
+        "CN05",
+        "CN06"
+      ]
+    },
+    "keyword": {
+      "type": "string",
+      "description": "检索关键词"
+    },
+    "sort_rule": {
+      "type": "string",
+      "description": "排序方式"
+    },
+    "result_rank": {
+      "type": "integer",
+      "description": "结果位次",
+      "minimum": 1
+    },
+    "candidate_title": {
+      "type": "string",
+      "description": "候选标题"
+    },
+    "candidate_url": {
+      "type": "string",
+      "description": "候选链接",
+      "format": "uri"
+    },
+    "product_group": {
+      "type": "string",
+      "description": "商品组 ID",
+      "pattern": "^PG-[0-9]{4}$"
+    },
+    "decision": {
+      "type": "string",
+      "description": "筛选决定",
+      "enum": [
+        "included",
+        "excluded",
+        "pending"
+      ]
+    },
+    "exclusion_reason_code": {
+      "type": "string",
+      "description": "排除原因",
+      "enum": [
+        "duplicate_case",
+        "no_color_name_evidence",
+        "non_color_sense",
+        "wrong_category",
+        "image_insufficient",
+        "roi_unusable",
+        "product_unavailable",
+        "outside_scope",
+        "other"
+      ]
+    },
+    "evidence_level": {
+      "type": "string",
+      "description": "色名证据等级",
+      "enum": [
+        "explicit_product_text",
+        "official_brand_color_name",
+        "researcher_visual_assignment"
+      ]
+    },
+    "operator_id": {
+      "type": "string",
+      "description": "操作人 ID"
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

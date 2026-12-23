@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "故宫与敦煌文化参照档案",
+  "description": "独立的故宫/敦煌文化参照，不并入商品统计，不自动作为参考色。",
+  "type": "object",
+  "x-table": "cultural_references",
+  "x-layer": "source",
+  "x-primary-key": [
+    "cultural_ref_id"
+  ],
+  "required": [
+    "cultural_ref_id",
+    "tradition",
+    "work_title",
+    "era",
+    "source_id",
+    "image_state",
+    "verification_status"
+  ],
+  "properties": {
+    "cultural_ref_id": {
+      "type": "string",
+      "description": "文化参照 ID",
+      "pattern": "^CREF-[0-9]{4}$"
+    },
+    "tradition": {
+      "type": "string",
+      "description": "文化参照系",
+      "enum": [
+        "forbidden_city",
+        "dunhuang",
+        "other"
+      ]
+    },
+    "work_title": {
+      "type": "string",
+      "description": "作品名或对象名",
+      "minLength": 1
+    },
+    "era": {
+      "type": "string",
+      "description": "年代"
+    },
+    "accession_or_cave_id": {
+      "type": "string",
+      "description": "馆藏号或洞窟编号"
+    },
+    "collection_or_site": {
+      "type": "string",
+      "description": "馆藏机构或遗址"
+    },
+    "source_id": {
+      "type": "string",
+      "description": "来源",
+      "pattern": "^SRC-[0-9]{4}$"
+    },
+    "image_path": {
+      "type": "string",
+      "description": "参照图片相对路径"
+    },
+    "image_sha256": {
+      "type": "string",
+      "description": "图片 SHA-256",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "image_state": {
+      "type": "string",
+      "description": "图像状态",
+      "enum": [
+        "present_state",
+        "restored",
+        "reconstruction",
+        "facsimile",
+        "unknown"
+      ]
+    },
+    "photographic_lighting_note": {
+      "type": "string",
+      "description": "拍摄与照明信息"
+    },
+    "color_space_note": {
+      "type": "string",
+      "description": "色彩空间说明"
+    },
+    "rights_note": {
+      "type": "string",
+      "description": "权利说明"
+    },
+    "verification_status": {
+      "type": "string",
+      "description": "核验状态",
+      "enum": [
+        "verified",
+        "partial",
+        "unverified",
+        "not_applicable"
+      ]
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

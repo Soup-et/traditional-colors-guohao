@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "商品色名证据库",
+  "description": "商品色名的明示证据、原文、截图与语境；核心分析只取明示证据且颜色义。",
+  "type": "object",
+  "x-table": "case_name_evidence",
+  "x-layer": "name",
+  "x-primary-key": [
+    "evidence_id"
+  ],
+  "required": [
+    "evidence_id",
+    "case_id",
+    "source_id",
+    "source_field",
+    "verbatim_text",
+    "evidence_level",
+    "context_sense",
+    "coder_id",
+    "coded_at"
+  ],
+  "properties": {
+    "evidence_id": {
+      "type": "string",
+      "description": "色名证据 ID",
+      "pattern": "^NE-[0-9]{4}$"
+    },
+    "case_id": {
+      "type": "string",
+      "description": "案例 ID",
+      "pattern": "^CASE-[0-9]{4}$"
+    },
+    "source_id": {
+      "type": "string",
+      "description": "来源",
+      "pattern": "^SRC-[0-9]{4}$"
+    },
+    "source_field": {
+      "type": "string",
+      "description": "证据出现位置",
+      "enum": [
+        "title",
+        "detail_text",
+        "package_text",
+        "brand_color_chart",
+        "image_text",
+        "other"
+      ]
+    },
+    "verbatim_text": {
+      "type": "string",
+      "description": "原文或包装文字",
+      "minLength": 1
+    },
+    "snapshot_path": {
+      "type": "string",
+      "description": "截图路径"
+    },
+    "snapshot_sha256": {
+      "type": "string",
+      "description": "截图 SHA-256",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "evidence_level": {
+      "type": "string",
+      "description": "案例色名证据等级",
+      "enum": [
+        "explicit_product_text",
+        "official_brand_color_name",
+        "researcher_visual_assignment"
+      ]
+    },
+    "context_sense": {
+      "type": "string",
+      "description": "语境义项",
+      "enum": [
+        "color",
+        "craft_process",
+        "artifact_or_place",
+        "metaphor",
+        "other",
+        "uncertain"
+      ]
+    },
+    "is_primary_evidence": {
+      "type": "boolean",
+      "description": "是否该案例的主要命名证据"
+    },
+    "coder_id": {
+      "type": "string",
+      "description": "编码人 ID",
+      "minLength": 1
+    },
+    "coded_at": {
+      "type": "string",
+      "description": "编码日期",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "A/B/C 设计方案元数据",
+  "description": "三套方案；C 只使用 B 的色值并调整面积比例和位置。",
+  "type": "object",
+  "x-table": "design_schemes",
+  "x-layer": "design",
+  "x-primary-key": [
+    "scheme_id"
+  ],
+  "required": [
+    "scheme_id",
+    "category",
+    "scheme_name",
+    "color_source_rule",
+    "status",
+    "constants_locked"
+  ],
+  "properties": {
+    "scheme_id": {
+      "type": "string",
+      "description": "方案 ID",
+      "enum": [
+        "DS-A",
+        "DS-B",
+        "DS-C"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "description": "锁定品类",
+      "enum": [
+        "phone_case",
+        "hanfu",
+        "milk_tea_packaging"
+      ]
+    },
+    "scheme_name": {
+      "type": "string",
+      "description": "方案名",
+      "minLength": 1
+    },
+    "color_source_rule": {
+      "type": "string",
+      "description": "配色来源规则",
+      "enum": [
+        "A_reference",
+        "B_measured_representative",
+        "C_redistribute_B"
+      ]
+    },
+    "rationale": {
+      "type": "string",
+      "description": "设计依据说明"
+    },
+    "status": {
+      "type": "string",
+      "description": "阶段状态",
+      "enum": [
+        "planned",
+        "prototyped",
+        "rendered",
+        "validated"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "description": "创建日期",
+      "format": "date"
+    },
+    "constants_locked": {
+      "type": "boolean",
+      "description": "名称、版式、字体、图案、尺寸、光照与导出设置是否锁定"
+    },
+    "success_criteria_locked_at": {
+      "type": "string",
+      "description": "成功标准锁定时间",
+      "format": "date-time"
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "来源与快照档案",
+  "description": "文献、博物馆记录、商品页面、包装照片等来源；所有证据最终指向来源。",
+  "type": "object",
+  "x-table": "sources",
+  "x-layer": "reference",
+  "x-primary-key": [
+    "source_id"
+  ],
+  "required": [
+    "source_id",
+    "source_type",
+    "title",
+    "verification_status"
+  ],
+  "properties": {
+    "source_id": {
+      "type": "string",
+      "description": "来源 ID",
+      "pattern": "^SRC-[0-9]{4}$"
+    },
+    "source_type": {
+      "type": "string",
+      "description": "来源类型",
+      "enum": [
+        "primary_text",
+        "modern_edition",
+        "museum_or_site_record",
+        "academic_reference",
+        "product_page",
+        "brand_official_page",
+        "package_photo",
+        "other"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "description": "题名或页面标题",
+      "minLength": 1
+    },
+    "author_or_organization": {
+      "type": "string",
+      "description": "作者或机构"
+    },
+    "year_or_period": {
+      "type": "string",
+      "description": "年份或年代"
+    },
+    "publisher_or_site": {
+      "type": "string",
+      "description": "出版者、馆藏机构或网站"
+    },
+    "edition_or_version": {
+      "type": "string",
+      "description": "版本或版次"
+    },
+    "volume_section": {
+      "type": "string",
+      "description": "卷次或章节"
+    },
+    "page_or_locator": {
+      "type": "string",
+      "description": "页码、条目、馆藏号或页面定位"
+    },
+    "url": {
+      "type": "string",
+      "description": "原始链接",
+      "format": "uri"
+    },
+    "accessed_date": {
+      "type": "string",
+      "description": "访问日期",
+      "format": "date"
+    },
+    "snapshot_path": {
+      "type": "string",
+      "description": "本地快照相对路径"
+    },
+    "snapshot_sha256": {
+      "type": "string",
+      "description": "快照 SHA-256",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "rights_note": {
+      "type": "string",
+      "description": "权利或使用说明"
+    },
+    "verification_status": {
+      "type": "string",
+      "description": "核验状态",
+      "enum": [
+        "verified",
+        "partial",
+        "unverified",
+        "not_applicable"
+      ]
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

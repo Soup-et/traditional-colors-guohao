@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "配色类型人工编码",
+  "description": "可选的配色结构类型编码，不替代可计算指标。",
+  "type": "object",
+  "x-table": "palette_assessments",
+  "x-layer": "use",
+  "x-primary-key": [
+    "assessment_id"
+  ],
+  "required": [
+    "assessment_id",
+    "case_id",
+    "palette_type",
+    "coder_id",
+    "coded_at"
+  ],
+  "properties": {
+    "assessment_id": {
+      "type": "string",
+      "description": "评估 ID",
+      "pattern": "^PAL-[0-9]{4}$"
+    },
+    "case_id": {
+      "type": "string",
+      "description": "案例 ID",
+      "pattern": "^CASE-[0-9]{4}$"
+    },
+    "image_id": {
+      "type": "string",
+      "description": "图片 ID",
+      "pattern": "^IMG-[0-9]{4}$"
+    },
+    "roi_variant_id": {
+      "type": "string",
+      "description": "ROI 变体 ID",
+      "pattern": "^RV-[0-9]{4}$"
+    },
+    "palette_type": {
+      "type": "string",
+      "description": "配色类型",
+      "enum": [
+        "monochromatic",
+        "analogous",
+        "contrast",
+        "neutral_with_accent",
+        "multicolor",
+        "other",
+        "uncertain"
+      ]
+    },
+    "coder_id": {
+      "type": "string",
+      "description": "编码人 ID"
+    },
+    "coded_at": {
+      "type": "string",
+      "description": "编码日期",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "参考色来源表",
+  "description": "参考色及来源；设计基准色不得标为可靠参考色。",
+  "type": "object",
+  "x-table": "reference_colors",
+  "x-layer": "reference",
+  "x-primary-key": [
+    "ref_color_id"
+  ],
+  "required": [
+    "ref_color_id",
+    "color_name_id",
+    "reference_type",
+    "hex_srgb",
+    "source_id",
+    "is_reliable_reference",
+    "is_primary_reference",
+    "verification_status"
+  ],
+  "properties": {
+    "ref_color_id": {
+      "type": "string",
+      "description": "参考色 ID",
+      "pattern": "^REF-[0-9]{4}$"
+    },
+    "color_name_id": {
+      "type": "string",
+      "description": "关联色名",
+      "enum": [
+        "CN01",
+        "CN02",
+        "CN03",
+        "CN04",
+        "CN05",
+        "CN06"
+      ]
+    },
+    "reference_type": {
+      "type": "string",
+      "description": "参考色来源类型",
+      "enum": [
+        "modern_literature",
+        "cultural_measured",
+        "design_baseline"
+      ]
+    },
+    "hex_srgb": {
+      "type": "string",
+      "description": "参考色 sRGB HEX",
+      "pattern": "^#[0-9A-F]{6}$"
+    },
+    "source_id": {
+      "type": "string",
+      "description": "来源",
+      "pattern": "^SRC-[0-9]{4}$"
+    },
+    "measurement_method": {
+      "type": "string",
+      "description": "测色方法"
+    },
+    "instrument": {
+      "type": "string",
+      "description": "仪器"
+    },
+    "illuminant": {
+      "type": "string",
+      "description": "光源"
+    },
+    "observer": {
+      "type": "string",
+      "description": "观察者条件"
+    },
+    "page_or_locator": {
+      "type": "string",
+      "description": "页码或定位"
+    },
+    "is_reliable_reference": {
+      "type": "boolean",
+      "description": "是否可作为可靠参考色；design_baseline 必须为 false"
+    },
+    "is_primary_reference": {
+      "type": "boolean",
+      "description": "是否该色名的主参考；每个色名至多一个，且仅 is_reliable_reference=true 的记录可为 true"
+    },
+    "verification_status": {
+      "type": "string",
+      "description": "核验状态",
+      "enum": [
+        "verified",
+        "partial",
+        "unverified",
+        "not_applicable"
+      ]
+    },
+    "verified_by": {
+      "type": "string",
+      "description": "核验人 ID"
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "reference_type": {
+            "const": "design_baseline"
+          }
+        },
+        "required": [
+          "reference_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "is_reliable_reference": {
+            "const": false
+          },
+          "is_primary_reference": {
+            "const": false
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "is_primary_reference": {
+            "const": true
+          }
+        },
+        "required": [
+          "is_primary_reference"
+        ]
+      },
+      "then": {
+        "properties": {
+          "is_reliable_reference": {
+            "const": true
+          }
+        }
+      }
+    }
+  ],
+  "additionalProperties": false
+}

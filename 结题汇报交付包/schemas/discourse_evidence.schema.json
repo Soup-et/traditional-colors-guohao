@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "商品文案原文库",
+  "description": "商品标题、详情、包装等文案原文、来源快照与文化指涉布尔标记。",
+  "type": "object",
+  "x-table": "discourse_evidence",
+  "x-layer": "meaning",
+  "x-primary-key": [
+    "discourse_evidence_id"
+  ],
+  "required": [
+    "discourse_evidence_id",
+    "case_id",
+    "source_id",
+    "source_field",
+    "verbatim_text",
+    "captured_at",
+    "collected_by",
+    "mentions_forbidden_city",
+    "mentions_dunhuang",
+    "mentions_ru_kiln",
+    "mentions_ancient_method",
+    "mentions_intangible_heritage",
+    "mentions_other_cultural"
+  ],
+  "properties": {
+    "discourse_evidence_id": {
+      "type": "string",
+      "description": "话语证据 ID",
+      "pattern": "^DE-[0-9]{4}$"
+    },
+    "case_id": {
+      "type": "string",
+      "description": "案例 ID",
+      "pattern": "^CASE-[0-9]{4}$"
+    },
+    "source_id": {
+      "type": "string",
+      "description": "来源",
+      "pattern": "^SRC-[0-9]{4}$"
+    },
+    "source_field": {
+      "type": "string",
+      "description": "文案位置",
+      "enum": [
+        "title",
+        "detail_text",
+        "package_text",
+        "social_copy",
+        "other"
+      ]
+    },
+    "verbatim_text": {
+      "type": "string",
+      "description": "原文",
+      "minLength": 1
+    },
+    "snapshot_path": {
+      "type": "string",
+      "description": "截图路径"
+    },
+    "snapshot_sha256": {
+      "type": "string",
+      "description": "截图 SHA-256",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "captured_at": {
+      "type": "string",
+      "description": "抓取时间",
+      "format": "date-time"
+    },
+    "collected_by": {
+      "type": "string",
+      "description": "采集人 ID"
+    },
+    "mentions_forbidden_city": {
+      "type": "boolean",
+      "description": "是否明确提故宫"
+    },
+    "mentions_dunhuang": {
+      "type": "boolean",
+      "description": "是否明确提敦煌"
+    },
+    "mentions_ru_kiln": {
+      "type": "boolean",
+      "description": "是否明确提汝窑"
+    },
+    "mentions_ancient_method": {
+      "type": "boolean",
+      "description": "是否明确提古法"
+    },
+    "mentions_intangible_heritage": {
+      "type": "boolean",
+      "description": "是否明确提非遗"
+    },
+    "mentions_other_cultural": {
+      "type": "boolean",
+      "description": "是否明确提其他文化指涉"
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

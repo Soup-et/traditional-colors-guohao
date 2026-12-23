@@ -1,0 +1,4 @@
+code,label_zh,definition,is_reliable_reference
+modern_literature,现代文献参考色,有明确现代文献或标准来源及可核查色值的参考色,yes
+cultural_measured,文物实测色,有仪器、光源与来源记录的文物或壁画实测色,yes
+design_baseline,设计基准色,为设计研究明确设定的基准色，不是历史标准或可靠参考色,no

@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ROI 变体与腐蚀移除区复核",
+  "description": "原始、腐蚀、膨胀、重画 mask；保留原 ROI 并记录被移除区域性质。",
+  "type": "object",
+  "x-table": "roi_variants",
+  "x-layer": "case",
+  "x-primary-key": [
+    "roi_variant_id"
+  ],
+  "required": [
+    "roi_variant_id",
+    "roi_id",
+    "variant_kind",
+    "parameter_json",
+    "mask_path",
+    "mask_sha256",
+    "area_px",
+    "status",
+    "removed_region_review"
+  ],
+  "properties": {
+    "roi_variant_id": {
+      "type": "string",
+      "description": "ROI 变体 ID",
+      "pattern": "^RV-[0-9]{4}$"
+    },
+    "roi_id": {
+      "type": "string",
+      "description": "原始 ROI",
+      "pattern": "^ROI-[0-9]{4}$"
+    },
+    "variant_kind": {
+      "type": "string",
+      "description": "变体类型",
+      "enum": [
+        "original",
+        "erosion",
+        "dilation",
+        "redraw"
+      ]
+    },
+    "parameter_json": {
+      "type": "object",
+      "description": "扰动参数，例如 {px:1,kernel:'3x3_square'}"
+    },
+    "mask_path": {
+      "type": "string",
+      "description": "变体 mask 相对路径"
+    },
+    "mask_sha256": {
+      "type": "string",
+      "description": "mask SHA-256",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "area_px": {
+      "type": "integer",
+      "description": "变体 mask 像素数",
+      "minimum": 0
+    },
+    "status": {
+      "type": "string",
+      "description": "有效状态",
+      "enum": [
+        "valid",
+        "empty",
+        "invalid"
+      ]
+    },
+    "removed_area_px": {
+      "type": "integer",
+      "description": "被移除像素数（腐蚀）",
+      "minimum": 0
+    },
+    "removed_area_fraction": {
+      "type": "number",
+      "description": "被移除面积占原 ROI 比例",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "removed_area_mean_Cab": {
+      "type": "number",
+      "description": "被移除区域平均 C*ab",
+      "minimum": 0
+    },
+    "removed_area_max_Cab": {
+      "type": "number",
+      "description": "被移除区域最大 C*ab",
+      "minimum": 0
+    },
+    "removed_region_review": {
+      "type": "string",
+      "description": "移除区性质人工复核",
+      "enum": [
+        "not_applicable",
+        "boundary_or_antialias",
+        "background_or_other",
+        "true_accent",
+        "mixed",
+        "uncertain"
+      ]
+    },
+    "removed_region_review_notes": {
+      "type": "string",
+      "description": "移除区复核备注"
+    }
+  },
+  "additionalProperties": false
+}

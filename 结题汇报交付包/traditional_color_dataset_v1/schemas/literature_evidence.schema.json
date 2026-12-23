@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "文献考据表",
+  "description": "六色文献考据；原文、释义、工艺说明与研究者推定分开记录。",
+  "type": "object",
+  "x-table": "literature_evidence",
+  "x-layer": "source",
+  "x-primary-key": [
+    "lit_evidence_id"
+  ],
+  "required": [
+    "lit_evidence_id",
+    "color_name_id",
+    "source_id",
+    "historical_term",
+    "original_text",
+    "evidence_level",
+    "context_sense",
+    "review_status"
+  ],
+  "properties": {
+    "lit_evidence_id": {
+      "type": "string",
+      "description": "文献证据 ID",
+      "pattern": "^LIT-[0-9]{4}$"
+    },
+    "color_name_id": {
+      "type": "string",
+      "description": "关联色名",
+      "enum": [
+        "CN01",
+        "CN02",
+        "CN03",
+        "CN04",
+        "CN05",
+        "CN06"
+      ]
+    },
+    "source_id": {
+      "type": "string",
+      "description": "来源",
+      "pattern": "^SRC-[0-9]{4}$"
+    },
+    "historical_term": {
+      "type": "string",
+      "description": "原文中出现的词形",
+      "minLength": 1
+    },
+    "original_text": {
+      "type": "string",
+      "description": "原文摘录",
+      "minLength": 1
+    },
+    "interpretation": {
+      "type": "string",
+      "description": "今译或释义"
+    },
+    "craft_description": {
+      "type": "string",
+      "description": "工艺或制作说明"
+    },
+    "researcher_inference": {
+      "type": "string",
+      "description": "研究者推定，须明确与原文分开"
+    },
+    "evidence_level": {
+      "type": "string",
+      "description": "文献证据等级",
+      "enum": [
+        "direct_color_name",
+        "related_craft_or_color_record",
+        "researcher_inference"
+      ]
+    },
+    "context_sense": {
+      "type": "string",
+      "description": "语境义项",
+      "enum": [
+        "color",
+        "craft_process",
+        "artifact_or_place",
+        "metaphor",
+        "other",
+        "uncertain"
+      ]
+    },
+    "quote_locator": {
+      "type": "string",
+      "description": "卷次、条目、页码或书影定位"
+    },
+    "snapshot_path": {
+      "type": "string",
+      "description": "书影或网页快照路径"
+    },
+    "snapshot_sha256": {
+      "type": "string",
+      "description": "快照 SHA-256",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "reviewer_id": {
+      "type": "string",
+      "description": "复核人 ID"
+    },
+    "review_status": {
+      "type": "string",
+      "description": "复核状态",
+      "enum": [
+        "pending",
+        "verified",
+        "disputed",
+        "rejected"
+      ]
+    },
+    "review_notes": {
+      "type": "string",
+      "description": "复核意见"
+    }
+  },
+  "additionalProperties": false
+}

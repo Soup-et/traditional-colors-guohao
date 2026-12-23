@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "设计 token（色值、面积、位置与证据）",
+  "description": "每个设计元素的色值、位置、角色与面积；C 的 source_color_token_id 必须指向 B 的 token。",
+  "type": "object",
+  "x-table": "design_tokens",
+  "x-layer": "design",
+  "x-primary-key": [
+    "token_id"
+  ],
+  "required": [
+    "token_id",
+    "scheme_id",
+    "element_id",
+    "design_role",
+    "hex_srgb",
+    "area_share"
+  ],
+  "properties": {
+    "token_id": {
+      "type": "string",
+      "description": "设计 token ID",
+      "pattern": "^DT-[0-9]{4}$"
+    },
+    "scheme_id": {
+      "type": "string",
+      "description": "方案 ID",
+      "enum": [
+        "DS-A",
+        "DS-B",
+        "DS-C"
+      ]
+    },
+    "element_id": {
+      "type": "string",
+      "description": "设计元素标识",
+      "minLength": 1
+    },
+    "position_code": {
+      "type": "string",
+      "description": "位置码",
+      "enum": [
+        "pc_base",
+        "pc_pattern",
+        "pc_camera_frame",
+        "pc_buttons_or_edge",
+        "pc_other",
+        "hf_main_fabric",
+        "hf_collar_trim",
+        "hf_cuff",
+        "hf_sash_or_waist",
+        "hf_pattern_or_embroidery",
+        "hf_other",
+        "mt_cup_body",
+        "mt_cup_sleeve",
+        "mt_lid_or_seal",
+        "mt_label_or_tag",
+        "mt_print_pattern",
+        "mt_straw_or_accessory",
+        "mt_other"
+      ]
+    },
+    "design_role": {
+      "type": "string",
+      "description": "设计角色",
+      "enum": [
+        "background",
+        "main",
+        "secondary",
+        "accent",
+        "unassigned"
+      ]
+    },
+    "hex_srgb": {
+      "type": "string",
+      "description": "sRGB HEX",
+      "pattern": "^#[0-9A-F]{6}$"
+    },
+    "L": {
+      "type": "number",
+      "description": "L*",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "a": {
+      "type": "number",
+      "description": "a*"
+    },
+    "b": {
+      "type": "number",
+      "description": "b*"
+    },
+    "C": {
+      "type": "number",
+      "description": "C*ab",
+      "minimum": 0
+    },
+    "h": {
+      "type": "number",
+      "description": "h_ab 度",
+      "minimum": 0,
+      "maximum": 360
+    },
+    "area_share": {
+      "type": "number",
+      "description": "面积比例",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "source_color_token_id": {
+      "type": "string",
+      "description": "C 对应 B 的 token ID",
+      "pattern": "^DT-[0-9]{4}$"
+    },
+    "evidence_ids": {
+      "type": "array",
+      "description": "对应证据/案例 ID",
+      "items": {
+        "type": "string",
+        "description": "证据引用",
+        "minLength": 1
+      }
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

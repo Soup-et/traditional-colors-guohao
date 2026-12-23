@@ -1,0 +1,4 @@
+code,label_zh,definition,core_analysis_eligible
+explicit_product_text,商品标题/详情/包装明示,商品标题、详情页或实物包装直接写出该色名,yes
+official_brand_color_name,品牌官方色名,品牌官方色卡、官方规格或品牌官方账号明确给出的色名,yes
+researcher_visual_assignment,研究者视觉归类,商品未明确如此命名而由研究者按色卡归类,no

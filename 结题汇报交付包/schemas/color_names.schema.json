@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "六个工作色名",
+  "description": "六个工作色名的固定 ID 与规范名；不是古代标准色清单。",
+  "type": "object",
+  "x-table": "color_names",
+  "x-layer": "reference",
+  "x-primary-key": [
+    "color_name_id"
+  ],
+  "required": [
+    "color_name_id",
+    "canonical_name_zh",
+    "canonical_name_en",
+    "name_slug"
+  ],
+  "properties": {
+    "color_name_id": {
+      "type": "string",
+      "description": "固定色名 ID",
+      "enum": [
+        "CN01",
+        "CN02",
+        "CN03",
+        "CN04",
+        "CN05",
+        "CN06"
+      ]
+    },
+    "canonical_name_zh": {
+      "type": "string",
+      "description": "规范中文名",
+      "minLength": 1
+    },
+    "canonical_name_en": {
+      "type": "string",
+      "description": "英文名",
+      "minLength": 1
+    },
+    "name_slug": {
+      "type": "string",
+      "description": "ASCII slug",
+      "pattern": "^[a-z]+$"
+    },
+    "search_variants": {
+      "type": "string",
+      "description": "检索用异体/组合写法，以 | 分隔；只用于检索，不替代文献考据"
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

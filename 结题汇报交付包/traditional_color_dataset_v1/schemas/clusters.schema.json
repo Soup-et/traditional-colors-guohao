@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "K-Means 簇结果",
+  "description": "某 run 在某 ROI 变体上的簇中心、占比与排序。",
+  "type": "object",
+  "x-table": "clusters",
+  "x-layer": "color",
+  "x-primary-key": [
+    "cluster_id"
+  ],
+  "required": [
+    "cluster_id",
+    "run_id",
+    "roi_variant_id",
+    "rank",
+    "centroid_L",
+    "centroid_a",
+    "centroid_b",
+    "centroid_C",
+    "hex_srgb",
+    "proportion",
+    "pixel_count",
+    "is_primary"
+  ],
+  "properties": {
+    "cluster_id": {
+      "type": "string",
+      "description": "簇 ID",
+      "pattern": "^CL-[0-9]{6}$"
+    },
+    "run_id": {
+      "type": "string",
+      "description": "运行 ID",
+      "pattern": "^RUN-[A-Z0-9][A-Z0-9_-]*$"
+    },
+    "roi_variant_id": {
+      "type": "string",
+      "description": "ROI 变体 ID",
+      "pattern": "^RV-[0-9]{4}$"
+    },
+    "rank": {
+      "type": "integer",
+      "description": "簇排序；1 为主色",
+      "minimum": 1
+    },
+    "centroid_L": {
+      "type": "number",
+      "description": "簇中心 L*",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "centroid_a": {
+      "type": "number",
+      "description": "簇中心 a*"
+    },
+    "centroid_b": {
+      "type": "number",
+      "description": "簇中心 b*"
+    },
+    "centroid_C": {
+      "type": "number",
+      "description": "簇中心 C*ab",
+      "minimum": 0
+    },
+    "centroid_h": {
+      "type": "number",
+      "description": "簇中心 h_ab 度；近中性时可空",
+      "minimum": 0,
+      "maximum": 360
+    },
+    "hex_srgb": {
+      "type": "string",
+      "description": "簇中心 sRGB HEX",
+      "pattern": "^#[0-9A-F]{6}$"
+    },
+    "proportion": {
+      "type": "number",
+      "description": "占 mask 有效像素比例",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "pixel_count": {
+      "type": "integer",
+      "description": "簇像素数",
+      "minimum": 1
+    },
+    "is_primary": {
+      "type": "boolean",
+      "description": "是否 rank 1 主色簇"
+    }
+  },
+  "additionalProperties": false
+}

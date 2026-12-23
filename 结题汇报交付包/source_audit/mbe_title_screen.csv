@@ -1,0 +1,19 @@
+﻿color_name_id,color_name,category_screen,doc_title_name_hits_all,doc_title_and_category_hits,interpretation
+CN01,天青,phone_case,22,0,title co-occurrence only; not accepted cases
+CN01,天青,hanfu,22,0,title co-occurrence only; not accepted cases
+CN01,天青,milk_tea_packaging,22,0,title co-occurrence only; not accepted cases
+CN02,竹青,phone_case,5,0,title co-occurrence only; not accepted cases
+CN02,竹青,hanfu,5,0,title co-occurrence only; not accepted cases
+CN02,竹青,milk_tea_packaging,5,0,title co-occurrence only; not accepted cases
+CN03,黛蓝,phone_case,0,0,title co-occurrence only; not accepted cases
+CN03,黛蓝,hanfu,0,0,title co-occurrence only; not accepted cases
+CN03,黛蓝,milk_tea_packaging,0,0,title co-occurrence only; not accepted cases
+CN04,月白,phone_case,4,0,title co-occurrence only; not accepted cases
+CN04,月白,hanfu,4,0,title co-occurrence only; not accepted cases
+CN04,月白,milk_tea_packaging,4,0,title co-occurrence only; not accepted cases
+CN05,胭脂,phone_case,6,0,title co-occurrence only; not accepted cases
+CN05,胭脂,hanfu,6,0,title co-occurrence only; not accepted cases
+CN05,胭脂,milk_tea_packaging,6,0,title co-occurrence only; not accepted cases
+CN06,朱砂,phone_case,110,0,title co-occurrence only; not accepted cases
+CN06,朱砂,hanfu,110,0,title co-occurrence only; not accepted cases
+CN06,朱砂,milk_tea_packaging,110,0,title co-occurrence only; not accepted cases

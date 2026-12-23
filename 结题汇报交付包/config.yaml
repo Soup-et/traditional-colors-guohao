@@ -1,0 +1,198 @@
+# 《研究口径 v1》冻结配置
+# 说明：本文件只冻结方法与规则，不填入任何未经恢复、核验的实证数据。
+
+protocol:
+  id: traditional-color-research
+  title: "传统色彩里的中国浪漫——从故宫·敦煌配色看现代设计中的国潮审美"
+  version: "1.0.2"
+  status: "frozen"
+  frozen_at: "2026-12-21"
+  revised_at: "2026-12-22"
+  timezone: "Asia/Shanghai"
+  revision_policy: >-
+    仅当证据不足或技术验证失败时，记录具体理由、影响范围与修订内容后再递增版本；
+    不因结果不显著、与中期 PPT 不一致或为了得到预期结论而修改口径。
+
+data_status:
+  raw_data_recovered: false
+  mode: "rebuild_from_zero"
+  provenance_note: "原始脚本、原始图片、案例表与色卡源文件无法找回；按从零重建处理。"
+  protocol_manifest: "protocol_manifest.json"
+  data_manifest: "data/manifest.json"
+  working_sampling_log: "data/sampling_log.csv"
+  frozen_sampling_template: "sampling_log.csv"
+  excluded_from_evidence:
+    - "中期 PPT 中的 28 条案例、26 张图、130 条主色记录及所有进度性数字"
+    - "中期 PPT 中未给出来源与计算过程的色差、阈值和结论"
+
+scope:
+  color_names: ["CN01", "CN02", "CN03", "CN04", "CN05", "CN06"]
+  categories: ["phone_case", "hanfu", "milk_tea_packaging"]
+  case_definition: >-
+    同一品牌、同一商品（同一款式/版型）、同一被命名的颜色款式记为一个案例；
+    同款不同色分别记案例，但共享 product_group；同款同色跨店铺或跨平台重复出现只记一次。
+  core_name_evidence_levels:
+    - "explicit_product_text"
+    - "official_brand_color_name"
+  supplementary_name_evidence_levels:
+    - "researcher_visual_assignment"
+  core_requires_color_sense: true
+
+sampling:
+  tiers:
+    T0:
+      target_cases: 6
+      design: "2 colors x 3 categories; technical pilot"
+      colors: ["CN06", "CN04"]
+    T1:
+      target_cases: 18
+      design: "6 colors x 3 categories x 1"
+    T2:
+      target_cases: 36
+      design: "6 colors x 3 categories x 2 independent cases"
+  eligible_t0_cases_may_count_toward_t1: true
+  require_sampling_log_before_inclusion: true
+  min_cells_for_base_loop: 18
+  gap_policy: "缺格必须记录原因，不降低证据标准补格。"
+  stop_rule: >-
+    若 18 格覆盖无法完成，暂停设计实验与话语分析，先完成基础取色与证据闭环；
+    不以扩大样本、增加品类或放宽纳入标准替代缺格说明。
+
+measurement:
+  color:
+    source_space: "sRGB (IEC 61966-2-1); 有 ICC 时先按 ICC 转换到 sRGB，无 ICC 时明确记为 sRGB 假设"
+    working_space: "CIELAB"
+    illuminant: "D65"
+    observer_degrees: 2
+    reference_white_xy: [0.3127, 0.3290]
+    alpha_policy: "排除 alpha=0 或透明背景像素；其余背景、文字、logo、阴影、皮肤按 ROI 编码排除"
+  delta_e:
+    formula: "CIEDE2000"
+    kL: 1.0
+    kC: 1.0
+    kH: 1.0
+    validation: "Sharma 等 CIEDE2000 补充测试数据；回归容差 ±0.05"
+    threshold_status: "本研究的操作定义，不是古代色彩标准"
+  clustering:
+    baseline_resolution: "original"
+    algorithm: "k-means"
+    implementation: "scikit-learn KMeans；每次运行记录精确库版本"
+    baseline:
+      space: "CIELAB"
+      k: 5
+      init: "k-means++"
+      n_init: 20
+      max_iter: 300
+      tol: 0.0001
+      random_seed: 20261221
+    cluster_order: ["proportion_desc", "centroid_L_asc", "centroid_a_asc", "centroid_b_asc"]
+    proportion_denominator: "ROI mask 内有效像素数"
+    rounding:
+      lab_decimals: 4
+      proportion_decimals: 6
+      hex: "sRGB 8-bit，大写，带 #"
+    baseline_roi_policy: "只用人工原始 ROI；原始 ROI 不腐蚀、不覆盖"
+  case_metrics:
+    primary_cluster: "rank 1（占比最高的簇）"
+    auxiliary_cluster_min_share: 0.10
+    auxiliary_selection: "占比 >= 0.10 的簇中，对主参考色 ΔE00 最小者"
+    auxiliary_interpretation: "仅表述为图中可检出与参考色接近的簇，不写参考色出现了"
+    no_reliable_reference: "参考色相关指标留空；仍可参与同名案例两两 ΔE00 与 RQ1b"
+  reference_colors:
+    reliable_types: ["modern_literature", "cultural_measured"]
+    non_reference_type: "design_baseline"
+    missing_policy: "无可靠参考色时允许缺失，不以设计基准色、案例均值或 PPT 数字补位"
+    primary_reference_rule:
+      max_per_color_name: 1
+      field: "is_primary_reference"
+      only_reliable: true
+      criteria: ["source_verifiability", "measurement_conditions", "context_match"]
+      selection_timing: "正式 RQ1 前预登记"
+      other_references_usage: "sensitivity_only"
+      forbid_selection_by_min_delta_e: true
+
+rq1b:
+  validation: "leave_one_product_group_out"
+  unit: "case"
+  query_color: "baseline case primary color（主 ROI 的 rank 1 簇中心）"
+  medoid_metric: "组内案例两两 ΔE00 的总和最小"
+  medoid_source: "训练组内该色名的真实案例主色，不是 Lab 均值"
+  tie_break: "case_id 升序"
+  prediction_tie_break: "color_name_id 升序并记录 tie"
+  training_missing_name_policy: >-
+    某一折训练集缺少任一色名时，该折标记为不可完整评估；
+    可保存其预测供审计，但不进入完整的 6x6 主混淆矩阵。
+  confusion_report:
+    report_valid_case_n: true
+    report_all_fold_status: true
+    report_complete_case_n: true
+  matrices:
+    reference_distance_matrix: "仅主参考色（is_primary_reference=true）；缺失时该行/列可缺"
+    case_medoid_distance_matrix: "六个色名的案例 medoid 两两 ΔE00；每格标 n"
+    keep_separate: true
+
+robustness:
+  baseline_run_role: "baseline"
+  report_by_type_separately: ["roi", "clustering", "compression", "scaling"]
+  roi:
+    morphology_kernel: "3x3 square"
+    erosion_px: [1, 2, 3]
+    dilation_px: [1, 2, 3]
+    keep_original_roi: true
+    inspect_removed_region: true
+    removed_region_review_required_for_erosion: true
+    if_true_accent_removed: "单独报告为真实点缀被移除，不把该腐蚀结果当作边界清理"
+  clustering:
+    k_values: [3, 5, 8]
+    color_spaces: ["CIELAB", "sRGB"]
+    all_other_parameters_equal_baseline: true
+  compression:
+    format: "JPEG"
+    qualities: [95, 80, 65]
+    reencode_from_original: true
+  scaling:
+    target_max_side_px: [256, 512, 1024]
+    downscale_only: true
+    rgb_interpolation: "LANCZOS"
+    mask_interpolation: "NEAREST"
+  metrics:
+    delta_e_against: "baseline primary color"
+    proportion_change_unit: "percentage_points"
+    report_case_level_min_max: true
+    report_most_sensitive_cases_per_type: 3
+  interpretation: >-
+    只描述已测试扰动下的稳定性范围，不是实物色差的置信区间；
+    不能覆盖未测试的拍摄光照、修图与屏幕呈现差异。
+
+chroma_analysis:
+  primary: "连续 C*ab 与 L*"
+  hsv_s_role: "仅补充，写作饱和度"
+  high_low_procedure: "以基线 case primary color 的 C*ab 全样本中位数为阈值；正式分析前锁定阈值"
+  high_low_threshold: null
+  threshold_lock_required_before_outcome_tables: true
+
+discourse:
+  multi_label: true
+  codes: ["direct_naming", "natural_imagery", "material_craft", "cultural_reference", "emotional_atmosphere", "other"]
+  double_coding_fraction_min: 0.20
+  double_coding_fraction_max: 0.30
+  report_agreement: ["raw_agreement", "cohen_kappa_when_estimable"]
+  within_category_only: true
+  small_group_rule: "组内 n<3 时只列案例与计数，不做归纳性描述"
+
+design:
+  category: null
+  category_lock_note: "设计开始前必须在三个品类中预登记一个，并记入口径变更记录"
+  schemes: ["A", "B", "C"]
+  scheme_A: "有出处的现代文献参考色，或明确标注的设计基准色"
+  scheme_B: "商品样本图测色的代表性配色"
+  scheme_C: "使用 B 的色值，仅调整面积比例和位置"
+  controlled_constants: ["product_name", "layout", "typography", "pattern", "display_size", "lighting", "export_settings"]
+  success_criteria:
+    register_before_render: true
+    primary_share_range: null
+    accent_area_share_range: null
+    c_uses_only_b_hex_values: true
+    c_changes_only_area_and_position: true
+    constants_identical_across_A_B_C: true
+  aesthetic_judgment: "不属于 v1 的自动成功标准；需要独立、预先登记的感知评价才能判断"

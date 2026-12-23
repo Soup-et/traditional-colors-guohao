@@ -1,0 +1,8 @@
+code,label_zh,definition
+official_studio,官方棚拍,官方统一背景或棚拍图
+official_scene,官方场景图,官方布景或生活场景图
+model_or_wearer,模特/穿戴展示,模特展示或真人穿戴图
+user_or_review_photo,用户/评价图,用户实拍或评价区图片
+packaging_photo,包装实拍,包装或标签特写
+other,其他,其他拍摄类型
+unknown,未知,无法判断

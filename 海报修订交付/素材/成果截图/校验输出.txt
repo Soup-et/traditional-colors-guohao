@@ -1,0 +1,25 @@
+$ python analysis_tools/validate_data.py
+rows: 73
+event_type: {'search_run': 36, 'candidate_screened': 22, 'gap_recorded': 6, 'case_included': 9}
+decision: {'<blank>': 42, 'pending': 9, 'excluded': 4, 'included': 18}
+unique log_id: 73; unique search_id: 36
+manifest hash: OK
+OK: all row-level checks passed
+
+EXIT=0
+
+$ python tools/validate_protocol.py
+FAILED: 1 issue(s)
+ - manifest hash mismatch: README.md
+
+EXIT=1
+
+$ python analysis_tools/validate_formal_cases.py
+formal tables: {'sources': 9, 'cases': 9, 'case_name_evidence': 9, 'images': 9, 'case_images': 9, 'rois': 9, 'roi_variants': 9, 'analysis_runs': 1, 'clusters': 45, 'case_color_metrics': 9}
+cases by tier: {'T1': 5, 'T0': 3, 'T2': 1}
+OK: formal case tables pass schema, hash, and referential checks
+
+EXIT=0
+
+$ final/SHA256SUMS.csv 校验
+54/54 一致；不一致 0 项

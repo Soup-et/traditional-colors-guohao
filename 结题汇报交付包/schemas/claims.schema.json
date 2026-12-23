@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "可追溯结论/主张",
+  "description": "每条结论挂到研究问题、证据、样本数与适用边界。",
+  "type": "object",
+  "x-table": "claims",
+  "x-layer": "claim",
+  "x-primary-key": [
+    "claim_id"
+  ],
+  "required": [
+    "claim_id",
+    "layer",
+    "research_question",
+    "claim_text",
+    "status",
+    "scope_statement"
+  ],
+  "properties": {
+    "claim_id": {
+      "type": "string",
+      "description": "主张 ID",
+      "pattern": "^CLM-[0-9]{3}$"
+    },
+    "layer": {
+      "type": "string",
+      "description": "研究层次",
+      "enum": [
+        "source",
+        "name",
+        "color",
+        "use",
+        "meaning",
+        "design"
+      ]
+    },
+    "research_question": {
+      "type": "string",
+      "description": "研究问题",
+      "enum": [
+        "RQ0",
+        "RQ1",
+        "RQ1b",
+        "RQ2",
+        "RQ3",
+        "RQ4",
+        "RQ5"
+      ]
+    },
+    "claim_text": {
+      "type": "string",
+      "description": "主张原文",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "description": "证据状态",
+      "enum": [
+        "draft",
+        "supported",
+        "limited",
+        "not_supported",
+        "retracted"
+      ]
+    },
+    "scope_statement": {
+      "type": "string",
+      "description": "适用边界与措辞限定",
+      "minLength": 1
+    },
+    "n_cases": {
+      "type": "integer",
+      "description": "涉及案例数",
+      "minimum": 0
+    },
+    "n_images": {
+      "type": "integer",
+      "description": "涉及图片数",
+      "minimum": 0
+    },
+    "n_valid": {
+      "type": "integer",
+      "description": "有效观察/有效案例数",
+      "minimum": 0
+    },
+    "run_ids": {
+      "type": "array",
+      "description": "对应运行 ID",
+      "items": {
+        "type": "string",
+        "description": "运行 ID",
+        "pattern": "^RUN-[A-Z0-9][A-Z0-9_-]*$"
+      }
+    },
+    "created_by": {
+      "type": "string",
+      "description": "创建人 ID"
+    },
+    "created_at": {
+      "type": "string",
+      "description": "创建日期",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

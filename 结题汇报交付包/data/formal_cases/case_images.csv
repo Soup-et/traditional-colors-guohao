@@ -1,0 +1,10 @@
+case_image_id,case_id,image_id,relation_type,is_primary,notes
+CI-0001,CASE-0001,IMG-0001,primary,true,正式案例主图；已核对标题与主图对应。
+CI-0002,CASE-0002,IMG-0002,primary,true,正式案例主图；已核对标题与主图对应。
+CI-0003,CASE-0003,IMG-0003,primary,true,正式案例主图；已核对标题与主图对应。
+CI-0004,CASE-0004,IMG-0004,primary,true,正式案例主图；已核对标题与主图对应。
+CI-0005,CASE-0005,IMG-0005,primary,true,正式案例主图；已核对标题与主图对应。
+CI-0006,CASE-0006,IMG-0006,primary,true,正式案例主图；已核对标题与主图对应。
+CI-0007,CASE-0007,IMG-0007,primary,true,正式案例主图；已核对标题与主图对应。
+CI-0008,CASE-0008,IMG-0008,primary,true,正式案例主图；已核对标题与主图对应。
+CI-0009,CASE-0009,IMG-0009,primary,true,正式案例主图；已核对标题与主图对应。

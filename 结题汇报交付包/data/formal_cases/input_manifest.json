@@ -1,0 +1,72 @@
+{
+  "run_id": "RUN-BASE-001",
+  "protocol_version": "1.0.2",
+  "created_at": "2026-12-22T12:28:54+08:00",
+  "config_sha256": "c91232ba27167d726cc0bcdd1efedc2a73b39195c53ccd6ee60743d57aac6159",
+  "code_sha256": "2746a52903ad4d5dcbc8b0852c4c2c56171704eda6a03a9669013f5c057248ea",
+  "cases": [
+    {
+      "case_id": "CASE-0001",
+      "key": "phone_zhuqing",
+      "image_sha256": "8607b44d81706a4acc93c0d14d1fbdbc3efcb7a1dfacff29ca5bcbd4a9eaa38a",
+      "mask_sha256": "677593fc3f6184bd7b4892b505d4d06dba22ba7227333956909d1d917c2ae086",
+      "roi_variant_id": "RV-0001"
+    },
+    {
+      "case_id": "CASE-0002",
+      "key": "phone_yanzhi",
+      "image_sha256": "e0d2feebf07e013dfcb8ac2f21229b314bb7ef566d3f1cafc671971e6797aea6",
+      "mask_sha256": "844ae3136184bcefee02bc237aeb001221356b1b86150fede7d86f506971ab1d",
+      "roi_variant_id": "RV-0002"
+    },
+    {
+      "case_id": "CASE-0003",
+      "key": "phone_zhu",
+      "image_sha256": "641d9bdfeba0ff2475dd8031497cb8dfaf736b7afc355863fe324958d83ec2df",
+      "mask_sha256": "8cdc753d39de1946607ceaf3e7ec409fff45efdf2a07153100cb5eb609785bab",
+      "roi_variant_id": "RV-0003"
+    },
+    {
+      "case_id": "CASE-0004",
+      "key": "cand02",
+      "image_sha256": "bbdc81a2fa931e8eb8019c821d2f66cd035382d90e3900c81eedbbeb7958b627",
+      "mask_sha256": "fab051c2fabcdd838760f46a94277b32ee58b195cc6ccc601d49fe421b25bd4e",
+      "roi_variant_id": "RV-0004"
+    },
+    {
+      "case_id": "CASE-0005",
+      "key": "cand04",
+      "image_sha256": "453a216e0187de43e5bf54e5e49dab2d894bed88c2d49b8b90411c0014b08b2d",
+      "mask_sha256": "8616283436ef67cddb7a432643d7fb85efa45d52b5e0955f8a566c8f70a14d01",
+      "roi_variant_id": "RV-0005"
+    },
+    {
+      "case_id": "CASE-0006",
+      "key": "cand05",
+      "image_sha256": "301764e9fb838e5d8fc58c27d063be5c5f336e8db751332596977574c8900f57",
+      "mask_sha256": "5b2834f942a0c77a821c2a5fe8f5929c991279057932ec7ff2de713036053fe5",
+      "roi_variant_id": "RV-0006"
+    },
+    {
+      "case_id": "CASE-0007",
+      "key": "cand06",
+      "image_sha256": "ebb7e5de107327486c21075c65dbbeb8af1bdb165a0ff7b2d1b4d09283aa225d",
+      "mask_sha256": "5212483cc1e2b517bd2ef5b8e2a130aff626e29945c554824e0f305b03ac2d26",
+      "roi_variant_id": "RV-0007"
+    },
+    {
+      "case_id": "CASE-0008",
+      "key": "cand07",
+      "image_sha256": "106af1ccd9f9b17ad46e623a3dfb0697cb034e35aa99355b63163e8c4a1cd959",
+      "mask_sha256": "e3a7d627b7f1404980f8765da0a66d299b98ed5085b8312286d385f45bf9500d",
+      "roi_variant_id": "RV-0008"
+    },
+    {
+      "case_id": "CASE-0009",
+      "key": "cand08",
+      "image_sha256": "2840767ea9c93575df2f9dc653efa163a2b9ee2fe9f1ff089081841cf0d82313",
+      "mask_sha256": "40ae7969e90d768f52eb4382702f8bcf8b0508589480d34d01300f260d60e63b",
+      "roi_variant_id": "RV-0009"
+    }
+  ]
+}

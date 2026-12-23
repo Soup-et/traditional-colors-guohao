@@ -1,0 +1,66 @@
+[
+  {
+    "candidate_key": "phone_zhu",
+    "page_url": "https://www.9ji.com/product/485793",
+    "accessed_at": "2026-12-21T21:41:50+08:00",
+    "status": "pending",
+    "page_metadata": {
+      "og:title": "图拉斯 iPhone 17 Pro Max 旋转支点 Q3Mono系列硅胶保护壳 朱砂红 - 报价、参数、图片与售后 - 九机",
+      "og:type": "website",
+      "og:url": "https://www.9ji.com/product/485793",
+      "og:image": "https://img2.ch999img.com/newstatic/72161/1f18315128ebc2eb.jpg",
+      "og:image:alt": "图拉斯 iPhone 17 Pro Max 旋转支点 Q3Mono系列硅胶保护壳 朱砂红商品图片",
+      "og:description": "九机提供图拉斯 iPhone 17 Pro Max 旋转支点 Q3Mono系列硅胶保护壳 朱砂红的最新报价、参数、图片和购买信息，是专业的手机数码类在线销售平台，提供正品行货以及专业售后与维修服务。图拉斯 iPhone 17 Pro Max 旋转支点 Q3Mono系列硅胶保护壳 朱砂红卖点：磁吸360支架，升级气囊，SGS认证防摔，支点支架",
+      "og:site_name": "九机",
+      "og:locale": "zh_CN"
+    },
+    "matched_text": [],
+    "image_url": "https://img2.ch999img.com/newstatic/72161/1f18315128ebc2eb.jpg",
+    "image_path": "data/candidates/phone_zhu.jpg",
+    "image_sha256": "641d9bdfeba0ff2475dd8031497cb8dfaf736b7afc355863fe324958d83ec2df",
+    "content_type": "image/jpeg"
+  },
+  {
+    "candidate_key": "hanfu_yue",
+    "page_url": "https://tao.hooos.com/goods_671860507276.html",
+    "accessed_at": "2026-12-21T21:41:56+08:00",
+    "status": "pending",
+    "page_metadata": {
+      "og:type": "product",
+      "og:url": "//tao.hooos.com/goods_671860507276.html",
+      "og:image": "https://img.alicdn.com/bao/uploaded/i4/356986086/O1CN01ndeUIG1upRCckiIeY_!!356986086.jpg",
+      "og:title": "风雅司制原创道袍棉麻白色春夏仙气汉服男女国潮风纯色神明少女男",
+      "og:description": "风雅司制原创道袍棉麻白色春夏仙气汉服男女国潮风纯色神明少女男_汉服连衣裙折扣商品_来自江苏常州的淘宝卖家风雅司制出售的优惠宝贝.",
+      "og:product:price": "15.8",
+      "og:product:orgprice": "89",
+      "og:product:currency": "CNY",
+      "og:product:score": "8.2",
+      "og:product:base_score": "10",
+      "og:product:brand": "风雅司制",
+      "og:product:category": "汉服连衣裙",
+      "og:product:nick": "name=风雅司制;"
+    },
+    "matched_text": [
+      "风雅司制棉麻月白道袍男女通穿"
+    ],
+    "image_url": "https://img.alicdn.com/bao/uploaded/i4/356986086/O1CN01ndeUIG1upRCckiIeY_!!356986086.jpg",
+    "image_path": "data/candidates/hanfu_yue.webp",
+    "image_sha256": "ddeafd1d8a1eb4ba5aa0f58bf1a67b3f3017291e72254a2e04c2c11861ceff53",
+    "content_type": "image/webp"
+  },
+  {
+    "candidate_key": "pack_yue_concept",
+    "page_url": "https://www.packdesigner.com/gallery/cn/work/detail?id=2651",
+    "accessed_at": "2026-12-21T21:41:58+08:00",
+    "status": "pending",
+    "page_metadata": {
+      "og:image": "https://cos.packdesigner.com/designer/work-water-2.0/fc3a2195-9d28-42ab-82f6-32bc4b93afb1.png",
+      "og:image:type": "image/jpeg"
+    },
+    "matched_text": [],
+    "image_url": "https://cos.packdesigner.com/designer/work-water-2.0/fc3a2195-9d28-42ab-82f6-32bc4b93afb1.png",
+    "image_path": "data/candidates/pack_yue_concept.jpg",
+    "image_sha256": "97820b4e83950af8756ab03cf915cd775f7aa4ce67f361274cf7faea5821f4a0",
+    "content_type": "image/png"
+  }
+]

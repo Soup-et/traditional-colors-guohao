@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "主张—证据链接",
+  "description": "把结论链接到案例、统计、文献或设计 token。",
+  "type": "object",
+  "x-table": "claim_evidence",
+  "x-layer": "claim",
+  "x-primary-key": [
+    "claim_evidence_id"
+  ],
+  "required": [
+    "claim_evidence_id",
+    "claim_id",
+    "evidence_type",
+    "evidence_ref",
+    "role"
+  ],
+  "properties": {
+    "claim_evidence_id": {
+      "type": "string",
+      "description": "链接 ID",
+      "pattern": "^CE-[0-9]{4}$"
+    },
+    "claim_id": {
+      "type": "string",
+      "description": "主张 ID",
+      "pattern": "^CLM-[0-9]{3}$"
+    },
+    "evidence_type": {
+      "type": "string",
+      "description": "证据类型",
+      "enum": [
+        "case",
+        "image",
+        "roi",
+        "cluster",
+        "statistic",
+        "literature",
+        "cultural_reference",
+        "design_token"
+      ]
+    },
+    "evidence_ref": {
+      "type": "string",
+      "description": "证据引用（ID 或表/图编号）",
+      "minLength": 1
+    },
+    "role": {
+      "type": "string",
+      "description": "证据作用",
+      "enum": [
+        "supports",
+        "contradicts",
+        "context"
+      ]
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

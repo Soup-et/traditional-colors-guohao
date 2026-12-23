@@ -1,0 +1,4 @@
+code,label_zh,definition,can_support_direct_origin_claim
+direct_color_name,直接以该色名指色,原文直接出现该色名并用于颜色义,yes
+related_craft_or_color_record,相关工艺或颜色记载,记载染制、材料或颜色但未直接以该色名指色,no
+researcher_inference,研究者推定,由原文或工艺推得而原文未明说的解释,no

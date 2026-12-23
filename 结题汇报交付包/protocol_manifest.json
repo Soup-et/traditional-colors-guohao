@@ -1,0 +1,260 @@
+{
+  "manifest_schema": "protocol-manifest/v1",
+  "protocol": {
+    "id": "traditional-color-research",
+    "version": "1.0.2",
+    "frozen_at": "2026-12-21",
+    "status": "frozen"
+  },
+  "data_status": "rebuild_from_zero",
+  "generated_at": "2026-12-22T12:29:01+08:00",
+  "note": "协议冻结文件清单。SHA-256 按生成时文件内容计算。修改协议须按 analysis_plan.md 第 14 节记录并升级版本；数据文件清单见 data/manifest.json。",
+  "excluded": [
+    "传统色彩里的中国浪漫-中期检查(2).pptx",
+    "data/ (see data/manifest.json)"
+  ],
+  "data_manifest": "data/manifest.json",
+  "file_count": 48,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5716,
+      "sha256": "a6b85460e61fca97b4e545017a700c46521c6f927642e6fc1894e1b7c7a1e4f5"
+    },
+    {
+      "path": "analysis_plan.md",
+      "bytes": 24254,
+      "sha256": "ea979d76a3f3ccae0ef2ce5d08e3d5e3d4d9a97561198166e2fd4a92846c02a3"
+    },
+    {
+      "path": "codebook/README.md",
+      "bytes": 1993,
+      "sha256": "a712bd24de5a6fce1200423401a31aa56d06c7267308c6f57824b0ab1f2c25d6"
+    },
+    {
+      "path": "codebook/case_name_evidence_levels.csv",
+      "bytes": 405,
+      "sha256": "e421db7b075c7f4f00a74cc2857f5f73ec7b9520deee62775f8713f83314be9b"
+    },
+    {
+      "path": "codebook/color_names.csv",
+      "bytes": 718,
+      "sha256": "673329700595f4f6f736225bceb066d00ddc1b3668c645ddd9c89291ed9c1b91"
+    },
+    {
+      "path": "codebook/context_senses.csv",
+      "bytes": 353,
+      "sha256": "b5de9aa4ff6160d6e510c901bc054fac02dbc0f6d8fd36c2245eb8ec0cd8c8e5"
+    },
+    {
+      "path": "codebook/design_roles.csv",
+      "bytes": 278,
+      "sha256": "4ec459c81fd33b28e2478e0e82e79fc0cf564a932e2c61fdf93b5efbe0bc3a40"
+    },
+    {
+      "path": "codebook/discourse_codes.csv",
+      "bytes": 664,
+      "sha256": "6095f604bb15815564949d8b73a6c994d15b54e354237fbaa249986549753093"
+    },
+    {
+      "path": "codebook/exclusion_reasons.csv",
+      "bytes": 742,
+      "sha256": "788fc6503efa1990cb5a336a0428e554ed48728c42ad251f91d22a54547e6628"
+    },
+    {
+      "path": "codebook/literature_evidence_levels.csv",
+      "bytes": 364,
+      "sha256": "58974c1e9458b159797a0f33ef898ef37e152f0cd19735d1bfe0fab67092ac89"
+    },
+    {
+      "path": "codebook/material_process.csv",
+      "bytes": 477,
+      "sha256": "e2bcde120935665bd501a7437b19a78ca0d4277c7abeea05707a3fd8a70d7dc3"
+    },
+    {
+      "path": "codebook/palette_types.csv",
+      "bytes": 401,
+      "sha256": "7948b9da3c2f25a6ede0a44cef6e434d9ff910f14b56d632cf2484d5a5d8b558"
+    },
+    {
+      "path": "codebook/photo_types.csv",
+      "bytes": 394,
+      "sha256": "dff38d177f99bba3c2934d8ee2481ccfb1aaa4103bf74fa7cc18293c0e8d955c"
+    },
+    {
+      "path": "codebook/position_codes.csv",
+      "bytes": 1349,
+      "sha256": "6c6cc39b545e939a5663270093e5fcba6dc3d77fc3c578a085d1982e29135d9e"
+    },
+    {
+      "path": "codebook/reference_types.csv",
+      "bytes": 371,
+      "sha256": "14aad68f252b81c945d3a8cf409a46284a046763c81798c0de4326b5499fae3e"
+    },
+    {
+      "path": "config.yaml",
+      "bytes": 8399,
+      "sha256": "c91232ba27167d726cc0bcdd1efedc2a73b39195c53ccd6ee60743d57aac6159"
+    },
+    {
+      "path": "data_dictionary.md",
+      "bytes": 22303,
+      "sha256": "4711565ccac3ee33216cbe1d456352d121e016a368442ce5d669eab839e3cb61"
+    },
+    {
+      "path": "sampling_log.csv",
+      "bytes": 208,
+      "sha256": "ccb5aa4c1d78d37ab366a29a9bb0dafc19212745a0a307e1556a4e89fcfc5676"
+    },
+    {
+      "path": "schemas/README.md",
+      "bytes": 3885,
+      "sha256": "9fc9d95397e246aefcd9acce2726ecf72a84f363aee4ad979010550083658970"
+    },
+    {
+      "path": "schemas/analysis_runs.schema.json",
+      "bytes": 2441,
+      "sha256": "1080d82359dcec2a416b63d739c91b0368d93ffecf6e6929a03190020f6542af"
+    },
+    {
+      "path": "schemas/case_color_metrics.schema.json",
+      "bytes": 3166,
+      "sha256": "5ab5bb2d4f616eca90fbc9c687e6411ea75dfdc8660470224ad667dd3cbad397"
+    },
+    {
+      "path": "schemas/case_discourse_codes.schema.json",
+      "bytes": 1296,
+      "sha256": "fa295f24e470aa4a95472f23eff74ff797d9dde7ecc1425dbe4977e0aa16f938"
+    },
+    {
+      "path": "schemas/case_images.schema.json",
+      "bytes": 1201,
+      "sha256": "f6c15af54b009a21d549d6a7bf74e42a146f4f9788e0511a1d1a5f6627ac832b"
+    },
+    {
+      "path": "schemas/case_name_evidence.schema.json",
+      "bytes": 2426,
+      "sha256": "318137f3fe9a48d1038de40376e197a32f513317c734bd9d1fba4ff0ee75cfdd"
+    },
+    {
+      "path": "schemas/cases.schema.json",
+      "bytes": 3172,
+      "sha256": "99841c61e1b0a46b34237d7170ef9034661da7704dbef0c02c26ffe049b3dd8d"
+    },
+    {
+      "path": "schemas/claim_evidence.schema.json",
+      "bytes": 1372,
+      "sha256": "e046e34b108ce2562fe0cc997acc1d1d7939ed022efe388c163ce68bd1f8e74e"
+    },
+    {
+      "path": "schemas/claims.schema.json",
+      "bytes": 2312,
+      "sha256": "8c4e1bacc53f0d5593b13082a15ba293cdc6ae5cf3e8dda05d8c9460789aa8fb"
+    },
+    {
+      "path": "schemas/clusters.schema.json",
+      "bytes": 2096,
+      "sha256": "2c3ccb16b1056b3f2b9de950d7e091cde077174d7659f2a63ccf28c804e82dce"
+    },
+    {
+      "path": "schemas/coding_audit_items.schema.json",
+      "bytes": 2181,
+      "sha256": "3cbe766909834ebb05b36c8f7775000cc47324e7966f775dabf8c955ed78428c"
+    },
+    {
+      "path": "schemas/color_names.schema.json",
+      "bytes": 1276,
+      "sha256": "dc1e4dfd9a42c4f76a0f9cebf01e595a6ce1ed6ebd55c34b33991d579ef65870"
+    },
+    {
+      "path": "schemas/cultural_references.schema.json",
+      "bytes": 2412,
+      "sha256": "5eb045eb07e4646ebd18d4a2e9e91fac757d32f8e76ac029f1084a64ff3c5160"
+    },
+    {
+      "path": "schemas/design_schemes.schema.json",
+      "bytes": 1928,
+      "sha256": "39a620f6c279523f2a969792daf18a34f675d06ccc60cb12d226e4949909bf1d"
+    },
+    {
+      "path": "schemas/design_tokens.schema.json",
+      "bytes": 2851,
+      "sha256": "7c5bb12aaebd9b7660aaf5edc05bc97a902ba9b622dcdd0d7fbe9c48ea623ce3"
+    },
+    {
+      "path": "schemas/discourse_evidence.schema.json",
+      "bytes": 2593,
+      "sha256": "963f659a4c4d339261ee7e257d10b7546afe04f2bd157622a9802a49c25222c4"
+    },
+    {
+      "path": "schemas/images.schema.json",
+      "bytes": 2744,
+      "sha256": "79362fea75e32cfecfe4d284df74d0761dc11fceb25f1821e48c660958a0f01b"
+    },
+    {
+      "path": "schemas/literature_evidence.schema.json",
+      "bytes": 2774,
+      "sha256": "4840aa4116827288e40217f9af798119a38271d4d4f4a973755ddc67ea64c253"
+    },
+    {
+      "path": "schemas/palette_assessments.schema.json",
+      "bytes": 1494,
+      "sha256": "66bb4d30f4d066cfee012edadd90d7e3a9ec8ee21b95aba04b0fb76d4e45576c"
+    },
+    {
+      "path": "schemas/reference_colors.schema.json",
+      "bytes": 3287,
+      "sha256": "be1f8ba5cfe4726c9438e6f984efb42502a4962a2ecba0f9d61d3052c9c3492f"
+    },
+    {
+      "path": "schemas/roi_variants.schema.json",
+      "bytes": 2593,
+      "sha256": "5a6a93afa0662d44c5485dd25ddd645b120cce33c79e46fc06ca6201f927d80f"
+    },
+    {
+      "path": "schemas/rois.schema.json",
+      "bytes": 3124,
+      "sha256": "e9cc45dc7d9e52ca72d2933637849f43f1b0f68f46f91ab2cbccefd5b3ae5415"
+    },
+    {
+      "path": "schemas/rq1b_fold_status.schema.json",
+      "bytes": 1801,
+      "sha256": "3fdad06ed92dea85356b13b271a8ec81ebe64a27c62db2e2ebcc2d2f5042bbc9"
+    },
+    {
+      "path": "schemas/rq1b_predictions.schema.json",
+      "bytes": 2222,
+      "sha256": "2672d0ef6ae6d16b9d9a59e99ce617d6d05ba6290657008730a1eafc3ae0cb1f"
+    },
+    {
+      "path": "schemas/sampling_log.schema.json",
+      "bytes": 3060,
+      "sha256": "76d3aecc1738b51538b4729f4a257e4e5f89efdcce02518bb1f9b6f7896d6c2b"
+    },
+    {
+      "path": "schemas/sources.schema.json",
+      "bytes": 2489,
+      "sha256": "95c78bb89915001630a2cffad3d7ccf1523d9fbd9c796dc5342be4fc94167895"
+    },
+    {
+      "path": "schemas/stability_metrics.schema.json",
+      "bytes": 2617,
+      "sha256": "773589693d76b0cffedfcf28b27efe01a421a2e2261c283e24a71ee65eeb87f8"
+    },
+    {
+      "path": "tools/build_formal_cases.py",
+      "bytes": 30625,
+      "sha256": "a789b52f5d34ca584cb335e6210a3d510af924547cfcff81ff81682bf2dfa4a2"
+    },
+    {
+      "path": "tools/build_manifests.py",
+      "bytes": 4654,
+      "sha256": "8a05461afbbf101fead851ac91da89973e4104865eb4a083e713daa7e190d096"
+    },
+    {
+      "path": "tools/validate_protocol.py",
+      "bytes": 11481,
+      "sha256": "b46adf97b3ddfc567eacf1b732875802dac8d825a4b89a81831308e4b7d641fa"
+    }
+  ]
+}

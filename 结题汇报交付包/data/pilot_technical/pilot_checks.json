@@ -1,0 +1,30 @@
+[
+  {
+    "candidate": "phone_zhu",
+    "status": "technical_only_pending",
+    "bbox_xyxy_exclusive": [
+      145,
+      190,
+      162,
+      360
+    ],
+    "image_sha256": "641d9bdfeba0ff2475dd8031497cb8dfaf736b7afc355863fe324958d83ec2df",
+    "mask_sha256": "64b29147d160778f32c04d6147e0419e0b683ed31796f50085968b3f8580ee58",
+    "repeat_primary_deltaE00": 0.0,
+    "notes": "红色手机壳左侧局部；页面为朱砂红，款式和命名仍待核验。"
+  },
+  {
+    "candidate": "hanfu_yue",
+    "status": "technical_only_pending",
+    "bbox_xyxy_exclusive": [
+      540,
+      720,
+      620,
+      840
+    ],
+    "image_sha256": "ddeafd1d8a1eb4ba5aa0f58bf1a67b3f3017291e72254a2e04c2c11861ceff53",
+    "mask_sha256": "13544477b83eddaf7ccb9a6a0efcb89719a0d194b5c138d1f26764be8bcc4ffa",
+    "repeat_primary_deltaE00": 0.0,
+    "notes": "衣料局部；页面正文称月白，标题称白色，图片款式对应仍待核验。"
+  }
+]

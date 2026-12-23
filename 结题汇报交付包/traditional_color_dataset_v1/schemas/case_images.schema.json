@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "案例—图片多对多关联",
+  "description": "处理案例与图片的多对多关系。",
+  "type": "object",
+  "x-table": "case_images",
+  "x-layer": "case",
+  "x-primary-key": [
+    "case_image_id"
+  ],
+  "required": [
+    "case_image_id",
+    "case_id",
+    "image_id",
+    "relation_type",
+    "is_primary"
+  ],
+  "properties": {
+    "case_image_id": {
+      "type": "string",
+      "description": "关系 ID",
+      "pattern": "^CI-[0-9]{4}$"
+    },
+    "case_id": {
+      "type": "string",
+      "description": "案例 ID",
+      "pattern": "^CASE-[0-9]{4}$"
+    },
+    "image_id": {
+      "type": "string",
+      "description": "图片 ID",
+      "pattern": "^IMG-[0-9]{4}$"
+    },
+    "relation_type": {
+      "type": "string",
+      "description": "关系类型",
+      "enum": [
+        "primary",
+        "supporting",
+        "packaging",
+        "detail",
+        "other"
+      ]
+    },
+    "is_primary": {
+      "type": "boolean",
+      "description": "是否该案例主要展示图"
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

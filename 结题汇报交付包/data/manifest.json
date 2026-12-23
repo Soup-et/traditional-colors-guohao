@@ -1,0 +1,374 @@
+{
+  "manifest_schema": "data-manifest/v1",
+  "protocol_version": "1.0.2",
+  "generated_at": "2026-12-22T12:29:01+08:00",
+  "note": "工作数据文件清单，独立于 protocol_manifest.json。新增或修改数据后运行 tools/build_manifests.py 更新本清单；验证脚本会检查列出的文件哈希。",
+  "file_count": 73,
+  "files": [
+    {
+      "path": "data/README.md",
+      "bytes": 1133,
+      "sha256": "b26eae658f886bbb484356b5d8172e4ede972066fe67dec92853a841ad252e81"
+    },
+    {
+      "path": "data/candidates/hanfu_yue.webp",
+      "bytes": 104038,
+      "sha256": "ddeafd1d8a1eb4ba5aa0f58bf1a67b3f3017291e72254a2e04c2c11861ceff53"
+    },
+    {
+      "path": "data/candidates/leads.json",
+      "bytes": 3495,
+      "sha256": "71475bd6c7d3c5a392e5ce105cad6ca2e71b89bc1916a4edf9ae91ab8c91df81"
+    },
+    {
+      "path": "data/candidates/pack_yue_concept.jpg",
+      "bytes": 5170413,
+      "sha256": "97820b4e83950af8756ab03cf915cd775f7aa4ce67f361274cf7faea5821f4a0"
+    },
+    {
+      "path": "data/candidates/phone_zhu.jpg",
+      "bytes": 314218,
+      "sha256": "641d9bdfeba0ff2475dd8031497cb8dfaf736b7afc355863fe324958d83ec2df"
+    },
+    {
+      "path": "data/corrections.md",
+      "bytes": 1064,
+      "sha256": "7d6cb16d7bfbfc7dc4f69281cecc1e7b290ec676e5042fe4ffffd0228e256c14"
+    },
+    {
+      "path": "data/formal_cases/README.md",
+      "bytes": 3727,
+      "sha256": "043745f23e3b7103d6d30e5c4ffcb3d9760d0b52f25693b6929c19964c440448"
+    },
+    {
+      "path": "data/formal_cases/analysis_runs.csv",
+      "bytes": 736,
+      "sha256": "82a6c4c5f81a196c9116eada8198ed871f51daa7fe720cad769d2e276ef07190"
+    },
+    {
+      "path": "data/formal_cases/case_color_metrics.csv",
+      "bytes": 1829,
+      "sha256": "ce32f8b6ea4fa85a6b9658941b021523ced0940c6410cafea42df6a638d4aa11"
+    },
+    {
+      "path": "data/formal_cases/case_images.csv",
+      "bytes": 927,
+      "sha256": "e6981640781b2f028415faa923e2ee2ecde9f353d6b1ce93b4dc5eb83d180b3d"
+    },
+    {
+      "path": "data/formal_cases/case_name_evidence.csv",
+      "bytes": 3365,
+      "sha256": "2db2c755ae5f8e419eea739c4c56291315a212d62f3cce86efcf006248495c4e"
+    },
+    {
+      "path": "data/formal_cases/cases.csv",
+      "bytes": 4358,
+      "sha256": "d335b5d7bd557aad24abced57272700af845bd7af039e437258a03db3b2b0472"
+    },
+    {
+      "path": "data/formal_cases/clusters.csv",
+      "bytes": 7402,
+      "sha256": "4e69cda44c8634ea9a0541d20289a07cda5c786092be447afd16625821ad6205"
+    },
+    {
+      "path": "data/formal_cases/images/cand02.jpg",
+      "bytes": 103284,
+      "sha256": "bbdc81a2fa931e8eb8019c821d2f66cd035382d90e3900c81eedbbeb7958b627"
+    },
+    {
+      "path": "data/formal_cases/images/cand04.jpg",
+      "bytes": 125755,
+      "sha256": "453a216e0187de43e5bf54e5e49dab2d894bed88c2d49b8b90411c0014b08b2d"
+    },
+    {
+      "path": "data/formal_cases/images/cand05.png",
+      "bytes": 245182,
+      "sha256": "301764e9fb838e5d8fc58c27d063be5c5f336e8db751332596977574c8900f57"
+    },
+    {
+      "path": "data/formal_cases/images/cand06.jpg",
+      "bytes": 393277,
+      "sha256": "ebb7e5de107327486c21075c65dbbeb8af1bdb165a0ff7b2d1b4d09283aa225d"
+    },
+    {
+      "path": "data/formal_cases/images/cand07.jpg",
+      "bytes": 174811,
+      "sha256": "106af1ccd9f9b17ad46e623a3dfb0697cb034e35aa99355b63163e8c4a1cd959"
+    },
+    {
+      "path": "data/formal_cases/images/cand08.png",
+      "bytes": 249687,
+      "sha256": "2840767ea9c93575df2f9dc653efa163a2b9ee2fe9f1ff089081841cf0d82313"
+    },
+    {
+      "path": "data/formal_cases/images/phone_yanzhi.jpg",
+      "bytes": 78297,
+      "sha256": "e0d2feebf07e013dfcb8ac2f21229b314bb7ef566d3f1cafc671971e6797aea6"
+    },
+    {
+      "path": "data/formal_cases/images/phone_zhu.jpg",
+      "bytes": 314218,
+      "sha256": "641d9bdfeba0ff2475dd8031497cb8dfaf736b7afc355863fe324958d83ec2df"
+    },
+    {
+      "path": "data/formal_cases/images/phone_zhuqing.jpg",
+      "bytes": 355566,
+      "sha256": "8607b44d81706a4acc93c0d14d1fbdbc3efcb7a1dfacff29ca5bcbd4a9eaa38a"
+    },
+    {
+      "path": "data/formal_cases/images.csv",
+      "bytes": 3970,
+      "sha256": "fec01459fe991abcb6144d5411f085869103797feb5938b26c6fc88bdba44876"
+    },
+    {
+      "path": "data/formal_cases/input_manifest.json",
+      "bytes": 2823,
+      "sha256": "908a2611f5ac54441637713b52886e24bec4c01bcbb181965b4ef22578c52434"
+    },
+    {
+      "path": "data/formal_cases/masks/cand02_formal.png",
+      "bytes": 1103,
+      "sha256": "fab051c2fabcdd838760f46a94277b32ee58b195cc6ccc601d49fe421b25bd4e"
+    },
+    {
+      "path": "data/formal_cases/masks/cand04_formal.png",
+      "bytes": 1007,
+      "sha256": "8616283436ef67cddb7a432643d7fb85efa45d52b5e0955f8a566c8f70a14d01"
+    },
+    {
+      "path": "data/formal_cases/masks/cand05_formal.png",
+      "bytes": 980,
+      "sha256": "5b2834f942a0c77a821c2a5fe8f5929c991279057932ec7ff2de713036053fe5"
+    },
+    {
+      "path": "data/formal_cases/masks/cand06_formal.png",
+      "bytes": 1242,
+      "sha256": "5212483cc1e2b517bd2ef5b8e2a130aff626e29945c554824e0f305b03ac2d26"
+    },
+    {
+      "path": "data/formal_cases/masks/cand07_formal.png",
+      "bytes": 913,
+      "sha256": "e3a7d627b7f1404980f8765da0a66d299b98ed5085b8312286d385f45bf9500d"
+    },
+    {
+      "path": "data/formal_cases/masks/cand08_formal.png",
+      "bytes": 459,
+      "sha256": "40ae7969e90d768f52eb4382702f8bcf8b0508589480d34d01300f260d60e63b"
+    },
+    {
+      "path": "data/formal_cases/masks/phone_yanzhi_formal.png",
+      "bytes": 894,
+      "sha256": "844ae3136184bcefee02bc237aeb001221356b1b86150fede7d86f506971ab1d"
+    },
+    {
+      "path": "data/formal_cases/masks/phone_zhu_formal.png",
+      "bytes": 851,
+      "sha256": "8cdc753d39de1946607ceaf3e7ec409fff45efdf2a07153100cb5eb609785bab"
+    },
+    {
+      "path": "data/formal_cases/masks/phone_zhuqing_formal.png",
+      "bytes": 825,
+      "sha256": "677593fc3f6184bd7b4892b505d4d06dba22ba7227333956909d1d917c2ae086"
+    },
+    {
+      "path": "data/formal_cases/roi_variants.csv",
+      "bytes": 2686,
+      "sha256": "c761dddd71059e2f0753aa2c6bf5c8b188877e3e320c5911b447848bbc5ecfb3"
+    },
+    {
+      "path": "data/formal_cases/rois.csv",
+      "bytes": 3161,
+      "sha256": "aceed18b11fbe9462f2a02d6ff7ad7d5fbb28af50f02c34bff766cd02b5b005b"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/cand02/clusters.csv",
+      "bytes": 1066,
+      "sha256": "f0f8b424fae53ae1e89c2cd07204fb5aa50963369235376d008bc4cbd26fa256"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/cand02/clusters.json",
+      "bytes": 3034,
+      "sha256": "8b5fed976c0d36b8369f6d36752248c5d2915b02f959de3edb427d8779705cbd"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/cand04/clusters.csv",
+      "bytes": 1035,
+      "sha256": "0927422f2272a7f6f8514d6fab8c169222f77a12cd4f43786bf3d7ffd460d3de"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/cand04/clusters.json",
+      "bytes": 2997,
+      "sha256": "4fa15f2110f211fb34c3dd3cfcd2bbe4c50ef7262f6adafc630420c2121f0260"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/cand05/clusters.csv",
+      "bytes": 1063,
+      "sha256": "31fc0ea59df1b39aba951b387771501f9babf864cbaebb61bd09644cd739cd22"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/cand05/clusters.json",
+      "bytes": 3031,
+      "sha256": "939663fbf1de6e47fbf200ba596c05a4b3068efe71ba0bfeda41079cebc2a2b4"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/cand06/clusters.csv",
+      "bytes": 1045,
+      "sha256": "c95eb5ded7c55df11df2a106702bfaeef00d53d950f69f1d5983c98fd0243055"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/cand06/clusters.json",
+      "bytes": 3012,
+      "sha256": "fb519fc45fca4774fa90572a7519220934d301f1cc59ac7a99a19e73b6d9f3a9"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/cand07/clusters.csv",
+      "bytes": 1033,
+      "sha256": "b2f0ac24f5b12de967e74fb2235a7acdd2cbcdeef937e10ae085157e50638ef0"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/cand07/clusters.json",
+      "bytes": 2996,
+      "sha256": "f0f496f10fd9144b9bc87478d033fa06f65d61fc59536fc69f3bae5280fb30f1"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/cand08/clusters.csv",
+      "bytes": 1042,
+      "sha256": "6d87b47c698973bf980a9c7a053e11858cd2dd4f2cc22678815a1106de889aa7"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/cand08/clusters.json",
+      "bytes": 3004,
+      "sha256": "c5fbfecf7fcdb8adc68d8126a93f7d0079c1b698357c16a3245a6047b009215d"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/phone_yanzhi/clusters.csv",
+      "bytes": 984,
+      "sha256": "a17f96225d29bb8304d1931b36a42a8f21b762fd929b3fd37f071b663d3d8607"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/phone_yanzhi/clusters.json",
+      "bytes": 2947,
+      "sha256": "c602da71c05af133e0a2c3c67fc593b3a61d8f5ef356216eba7909dcb823b1fa"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/phone_zhu/clusters.csv",
+      "bytes": 1025,
+      "sha256": "7384c5e933c386d60fe896ad6184c2c4369218e5c700acec9db364a9dc4551d6"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/phone_zhu/clusters.json",
+      "bytes": 2987,
+      "sha256": "de6d59a70c53c845e5021d103a1219cd8f0f6b596649677a42b5b9caf5b33c37"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/phone_zhuqing/clusters.csv",
+      "bytes": 1030,
+      "sha256": "d787aeb8dbb03124261917c944ab90efb4435c46081f5c5979b453bbadf3a2bd"
+    },
+    {
+      "path": "data/formal_cases/runs/RUN-BASE-001/phone_zhuqing/clusters.json",
+      "bytes": 2992,
+      "sha256": "6af4ed910f811955ad923c2c87a0161ae105fe31148690b9250efdbf5e0bbb0f"
+    },
+    {
+      "path": "data/formal_cases/snapshots/cand02.html",
+      "bytes": 165553,
+      "sha256": "48e06c10af9a70ab6da9deca28c14cf1e685c41775118d6335ff405354abacc3"
+    },
+    {
+      "path": "data/formal_cases/snapshots/cand04.html",
+      "bytes": 1087518,
+      "sha256": "697a1b28721257efe6b894e7b0f232ebafcc50c18a73cb894db206c57b9189b9"
+    },
+    {
+      "path": "data/formal_cases/snapshots/cand05.html",
+      "bytes": 318416,
+      "sha256": "fe4b244d814eea148a7d5fbe4fc55cb27a2d8e6272291fc9d5d51fa10ef41854"
+    },
+    {
+      "path": "data/formal_cases/snapshots/cand06.html",
+      "bytes": 166903,
+      "sha256": "f2472feed56630ccc0f70455d79da198821c7761393f0352c77aa75b6c44756f"
+    },
+    {
+      "path": "data/formal_cases/snapshots/cand07.html",
+      "bytes": 167923,
+      "sha256": "6d1b1f2d7915c22c647a2d6b387cea27b24f8b6b53b22f0ab3a550b9d65fdc64"
+    },
+    {
+      "path": "data/formal_cases/snapshots/cand08.html",
+      "bytes": 172052,
+      "sha256": "a933a97f8374c1ada2e7a1b381df6c5584d2e467b3237504c975f39abc737412"
+    },
+    {
+      "path": "data/formal_cases/snapshots/phone_yanzhi.html",
+      "bytes": 670224,
+      "sha256": "2c5fd0656e00ac2c9cd106ace3adada70516d2ffcd7467c00d0531602f823765"
+    },
+    {
+      "path": "data/formal_cases/snapshots/phone_zhu.html",
+      "bytes": 667517,
+      "sha256": "a5927b5bac682ed64d143d9abd5c3631f3ef0ee249855609e6aadc2311ce6596"
+    },
+    {
+      "path": "data/formal_cases/snapshots/phone_zhuqing.html",
+      "bytes": 661427,
+      "sha256": "23fe6ebaf98685937fad3f4fc944b9c6d6fbbac96f7a512d2ef71359984ed516"
+    },
+    {
+      "path": "data/formal_cases/sources.csv",
+      "bytes": 5086,
+      "sha256": "319e76db336461bb8ce65973ad9a88c2ce7b66a2f3cbf9a240cd99e72016e33b"
+    },
+    {
+      "path": "data/formal_cases/summary.json",
+      "bytes": 709,
+      "sha256": "b7e9eae0ad3ab9ec84e9727e467dc78264ee06b0b33e5ad53cdac6c558e6ba65"
+    },
+    {
+      "path": "data/pilot_technical/README.md",
+      "bytes": 1781,
+      "sha256": "7f282cb41ce443343fc0ba8aec57c78aba3bde9146b9f269cd1e768e01b01542"
+    },
+    {
+      "path": "data/pilot_technical/hanfu_yue/clusters.csv",
+      "bytes": 1062,
+      "sha256": "710d4f63a00aa52b40a9e20c4362e522423c2ae01ea3dae048916664c376a30e"
+    },
+    {
+      "path": "data/pilot_technical/hanfu_yue/clusters.json",
+      "bytes": 3031,
+      "sha256": "4522d0b38fb2b41250c03d71e12fb1d4e8582de54b253ba27fbd7133bd77e1da"
+    },
+    {
+      "path": "data/pilot_technical/hanfu_yue_mask.png",
+      "bytes": 1373,
+      "sha256": "13544477b83eddaf7ccb9a6a0efcb89719a0d194b5c138d1f26764be8bcc4ffa"
+    },
+    {
+      "path": "data/pilot_technical/phone_zhu/clusters.csv",
+      "bytes": 1038,
+      "sha256": "01d41dd3c27b2a22ecda5dd8de41405a44067e5ff477c88ba8d8e0bbb6a90a29"
+    },
+    {
+      "path": "data/pilot_technical/phone_zhu/clusters.json",
+      "bytes": 3002,
+      "sha256": "623e1ed2fb2a507dc48ee00b42fea9c4001f9f61dc3fea49b639930b9b4e68ad"
+    },
+    {
+      "path": "data/pilot_technical/phone_zhu_mask.png",
+      "bytes": 1012,
+      "sha256": "64b29147d160778f32c04d6147e0419e0b683ed31796f50085968b3f8580ee58"
+    },
+    {
+      "path": "data/pilot_technical/pilot_checks.json",
+      "bytes": 944,
+      "sha256": "f51077b0aa165537c28b8c48c2a6a1bad26f74ff74b6ca1af30ca13d1b0f2ecb"
+    },
+    {
+      "path": "data/sampling_log.csv",
+      "bytes": 23244,
+      "sha256": "0eca2043650cbe19d7b1c6e9625d296e252b14991a6e302af1dcef8c324af0d4"
+    }
+  ]
+}

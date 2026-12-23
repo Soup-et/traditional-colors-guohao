@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RQ1b 留一商品组折状态",
+  "description": "每个 product_group 一折；训练集缺任一名时不可完整评估。",
+  "type": "object",
+  "x-table": "rq1b_fold_status",
+  "x-layer": "color",
+  "x-primary-key": [
+    "fold_id"
+  ],
+  "required": [
+    "fold_id",
+    "held_out_product_group",
+    "held_out_case_count",
+    "training_case_count",
+    "missing_color_names",
+    "complete_evaluation",
+    "status"
+  ],
+  "properties": {
+    "fold_id": {
+      "type": "string",
+      "description": "折 ID",
+      "pattern": "^FOLD-[0-9]{4}$"
+    },
+    "held_out_product_group": {
+      "type": "string",
+      "description": "被留出商品组",
+      "pattern": "^PG-[0-9]{4}$"
+    },
+    "held_out_case_count": {
+      "type": "integer",
+      "description": "留出案例数",
+      "minimum": 1
+    },
+    "training_case_count": {
+      "type": "integer",
+      "description": "训练案例数",
+      "minimum": 0
+    },
+    "missing_color_names": {
+      "type": "array",
+      "description": "训练集缺少的色名",
+      "items": {
+        "type": "string",
+        "description": "色名 ID",
+        "enum": [
+          "CN01",
+          "CN02",
+          "CN03",
+          "CN04",
+          "CN05",
+          "CN06"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "complete_evaluation": {
+      "type": "boolean",
+      "description": "训练是否含全部六个色名、可完整评估"
+    },
+    "status": {
+      "type": "string",
+      "description": "折状态",
+      "enum": [
+        "complete",
+        "incomplete_missing_name",
+        "invalid"
+      ]
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

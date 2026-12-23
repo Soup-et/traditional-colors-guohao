@@ -1,0 +1,18 @@
+candidate_id,category,color_name_id,title,source_url,evidence_status,image_path,review_note,origin
+CAND-0001,phone_case,CN06,图拉斯 Q3Mono 朱砂红,https://www.9ji.com/product/485793,pending,assets/phone_zhu.jpg,商品标题和颜色选项有朱砂红；需核对图像与款式，复合色名是否纳入待复核。,sampling_log_original
+CAND-0002,phone_case,CN04,依云诺手机壳 彩银白月白,https://www.jd.com/xinghao/14065d59100c5365abbfb.html,pending,,聚合页显示月白选项；需定位单品和对应图片。,sampling_log_original
+CAND-0003,hanfu,CN06,Guang Xiu Zhu Sha,https://www.newhanfu.com/shop/zhu-sha,pending,,页面索引标题为 Zhu Sha（朱砂）；需确认中文命名语境及图片，直接访问返回 403。,sampling_log_original
+CAND-0004,hanfu,CN06,踏云馆 朱砂色宋制长褙子,https://mt.sohu.com/fashion/d20171011/197450542_526455.shtml,pending,,媒体报道的服装分类，需复核品牌原始命名与图像对应。,sampling_log_original
+CAND-0005,hanfu,CN04,月下弦音 明制锦缎马面,https://chinasquad.com/zh-hans/products/yue-xia-xian-yin-moonlit-string-ming-style-brocade-mamian?variant=68103946338532,pending,,索引显示月白色上衣；直接访问返回 429，图片尚未核实。,sampling_log_original
+CAND-0006,hanfu,CN04,风雅司制棉麻月白道袍,https://tao.hooos.com/goods_671860507276.html,pending,assets/hanfu_yue.webp,页面正文有月白道袍，OG 标题为白色；需核对颜色款与图片。,sampling_log_original
+CAND-0007,hanfu,CN04,钟灵记 星辰 ZLJ812 月白,https://wiki.smzdm.com/p/81zxprn/,pending,,索引显示颜色规格月白；直接访问未获取可核对图片。,sampling_log_original
+CAND-0008,milk_tea_packaging,CN04,罐装桂花乌龙奶茶包装设计,https://www.packdesigner.com/gallery/cn/work/detail?id=2651,excluded,,月白出现在设计师方案描述；尚无品牌实际商品命名证据，不能纳入核心。,sampling_log_original
+CAND-0009,milk_tea_packaging,CN06,茶颜悦色品牌视觉讨论,https://m.cyzone.cn/article/639101,excluded,,报道以朱砂色描述标志，未找到特定商品的明示色名。,sampling_log_original
+CAND-0010,milk_tea_packaging,CN06,故宫角楼咖啡·敦煌杯,https://www.interpack-cn.com/news/info/1417,excluded,,朱砂一词对应文中其他彩妆色号，不能迁移至奶茶包装。,sampling_log_original
+CAND-0011,milk_tea_packaging,CN06,霸王茶姬包装设计解析,https://www.sohu.com/a/1061060173_100154685,excluded,,文章以朱砂红描述品牌色系，未核到具体商品的品牌明示色名。,sampling_log_original
+CAND-0012,phone_case,CN02,猿气 水墨系列 iPhone 14 Pro 竹青,https://www.9ji.com/product/191389,pending_review,assets/phone_zhuqing.jpg,页面标题显示色名；需复核原始款式、图片及色名语境。,public_page
+CAND-0013,phone_case,CN05,乐物 Qsoft iPhone 18 Pro/17 Pro 胭脂,https://www.9ji.com/product/505581,pending_review,assets/phone_yanzhi.jpg,页面标题显示色名；需复核原始款式、图片及色名语境。,public_page
+CAND-0014,hanfu,CN05,镜水桐光 重雪 方领半袖 CX001 胭脂,https://wiki.smzdm.com/p/d1po446/,pending_review,,索引显示颜色规格；未获取对应图片。,web_search_index
+CAND-0015,hanfu,CN01,长安汉服 团花绣圆领中长纱衫灯笼裤套装,https://www.changanhanfu.com/CNY/zh_Hans_CN/product/qita-d796b4a0-sffe5-tcef5,pending_review,,商品描述提天青配浅裤；款式对应待核，直接访问受限。,web_search_index
+CAND-0016,hanfu,CN03,织造司 黛蓝苑 改良唐制套装,https://tao.hooos.com/goods_jDorVXOC0tJA0ZJw7kuBKGcJte-0Rakk7FBaxb2gpXUw.html,pending_review,,黛蓝苑可能是款名，颜色义待核。,web_search_index
+CAND-0017,phone_case,CN03,BLUEO 蓝猩手机壳 黛蓝磁吸款,https://www.jd.com/pinpai1/998751ad975ac1682c7e.html,pending_review,,聚合页线索，需定位单品。,web_search_index

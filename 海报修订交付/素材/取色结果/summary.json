@@ -1,0 +1,44 @@
+{
+  "protocol_version": "1.0.2",
+  "run_id": "RUN-BASE-001",
+  "formal_cases": 9,
+  "T0_cases": 3,
+  "T0_target": 6,
+  "T1_covered_cells": 8,
+  "T1_target": 18,
+  "T2_cases": 9,
+  "T2_target": 36,
+  "cells_with_two_cases": 1,
+  "cells_target": 18,
+  "category_counts": {
+    "phone_case": 4,
+    "hanfu": 5,
+    "milk_tea_packaging": 0
+  },
+  "first_tier_counts": {
+    "T0": 3,
+    "T1": 5,
+    "T2": 1
+  },
+  "by_tier": {
+    "T0": [
+      "CASE-0003",
+      "CASE-0004",
+      "CASE-0005"
+    ],
+    "T1": [
+      "CASE-0001",
+      "CASE-0002",
+      "CASE-0006",
+      "CASE-0007",
+      "CASE-0008"
+    ],
+    "T2": [
+      "CASE-0009"
+    ]
+  },
+  "status": {
+    "included": 9,
+    "pending": 0
+  }
+}

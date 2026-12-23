@@ -1,0 +1,19 @@
+﻿color_name_id,color_name,category,category_zh,current_status,priority,note
+CN01,天青,phone_case,手机壳,无候选,T1 补缺,
+CN01,天青,hanfu,汉服,候选,T1 补缺,已有线索，可继续核，但优先新线索
+CN01,天青,milk_tea_packaging,奶茶包装,无候选,需新线索,
+CN02,竹青,phone_case,手机壳,正式 T1,已有正式,
+CN02,竹青,hanfu,汉服,无候选,T1 补缺,
+CN02,竹青,milk_tea_packaging,奶茶包装,无候选,需新线索,
+CN03,黛蓝,phone_case,手机壳,候选,T1 补缺,已有线索，可继续核，但优先新线索
+CN03,黛蓝,hanfu,汉服,候选,T1 补缺,已有线索，可继续核，但优先新线索
+CN03,黛蓝,milk_tea_packaging,奶茶包装,无候选,需新线索,
+CN04,月白,phone_case,手机壳,候选,T0 优先,已有线索，可继续核，但优先新线索
+CN04,月白,hanfu,汉服,候选,T0 优先,已有线索，可继续核，但优先新线索
+CN04,月白,milk_tea_packaging,奶茶包装,排除,已排除，除非有一手新证据,不重复找同类二手描述
+CN05,胭脂,phone_case,手机壳,正式 T1,已有正式,
+CN05,胭脂,hanfu,汉服,候选,T1 补缺,已有线索，可继续核，但优先新线索
+CN05,胭脂,milk_tea_packaging,奶茶包装,无候选,需新线索,
+CN06,朱砂,phone_case,手机壳,正式 T0,已有正式,
+CN06,朱砂,hanfu,汉服,候选,T0 优先,已有线索，可继续核，但优先新线索
+CN06,朱砂,milk_tea_packaging,奶茶包装,排除,已排除，除非有一手新证据,不重复找同类二手描述

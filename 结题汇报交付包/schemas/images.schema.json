@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "图片文件登记",
+  "description": "实际图片文件、哈希、ICC 与拍摄类型。",
+  "type": "object",
+  "x-table": "images",
+  "x-layer": "case",
+  "x-primary-key": [
+    "image_id"
+  ],
+  "required": [
+    "image_id",
+    "source_id",
+    "file_path",
+    "sha256",
+    "mime_type",
+    "width_px",
+    "height_px",
+    "icc_profile_present",
+    "color_space_assumption",
+    "photo_type"
+  ],
+  "properties": {
+    "image_id": {
+      "type": "string",
+      "description": "图片 ID",
+      "pattern": "^IMG-[0-9]{4}$"
+    },
+    "source_id": {
+      "type": "string",
+      "description": "来源",
+      "pattern": "^SRC-[0-9]{4}$"
+    },
+    "file_path": {
+      "type": "string",
+      "description": "图片相对路径",
+      "minLength": 1
+    },
+    "sha256": {
+      "type": "string",
+      "description": "文件 SHA-256",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "mime_type": {
+      "type": "string",
+      "description": "MIME 类型",
+      "enum": [
+        "image/jpeg",
+        "image/png",
+        "image/webp",
+        "image/avif",
+        "image/tiff",
+        "image/heic",
+        "other"
+      ]
+    },
+    "width_px": {
+      "type": "integer",
+      "description": "宽度像素",
+      "minimum": 1
+    },
+    "height_px": {
+      "type": "integer",
+      "description": "高度像素",
+      "minimum": 1
+    },
+    "icc_profile_present": {
+      "type": "boolean",
+      "description": "是否嵌入 ICC profile"
+    },
+    "icc_profile_sha256": {
+      "type": "string",
+      "description": "ICC profile SHA-256",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "icc_description": {
+      "type": "string",
+      "description": "ICC 描述"
+    },
+    "color_space_assumption": {
+      "type": "string",
+      "description": "无 ICC 时的空间假设",
+      "enum": [
+        "sRGB",
+        "DisplayP3",
+        "AdobeRGB",
+        "CMYK",
+        "unknown"
+      ]
+    },
+    "photo_type": {
+      "type": "string",
+      "description": "拍摄类型",
+      "enum": [
+        "official_studio",
+        "official_scene",
+        "model_or_wearer",
+        "user_or_review_photo",
+        "packaging_photo",
+        "other",
+        "unknown"
+      ]
+    },
+    "origin_url": {
+      "type": "string",
+      "description": "原图链接",
+      "format": "uri"
+    },
+    "downloaded_or_captured_at": {
+      "type": "string",
+      "description": "获取日期",
+      "format": "date"
+    },
+    "rights_or_usage_note": {
+      "type": "string",
+      "description": "权利或使用说明"
+    },
+    "notes": {
+      "type": "string",
+      "description": "备注"
+    }
+  },
+  "additionalProperties": false
+}

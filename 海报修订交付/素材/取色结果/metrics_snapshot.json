@@ -1,0 +1,635 @@
+{
+  "protocol_version": "1.0.2",
+  "protocol_files": 48,
+  "data_files": 73,
+  "schema_count": 26,
+  "codebook_csv_count": 12,
+  "log": {
+    "rows": 73,
+    "event_type": {
+      "search_run": 36,
+      "candidate_screened": 22,
+      "gap_recorded": 6,
+      "case_included": 9
+    },
+    "decision": {
+      "blank": 42,
+      "pending": 9,
+      "excluded": 4,
+      "included": 18
+    }
+  },
+  "catalog": {
+    "rows": 17,
+    "status": {
+      "pending": 7,
+      "excluded": 4,
+      "pending_review": 6
+    },
+    "cells_pending": 10,
+    "cells_excluded": 2,
+    "cells_none": 6,
+    "cells_total": 18,
+    "cells": {
+      "CN01|phone_case": [],
+      "CN01|hanfu": [
+        "pending_review"
+      ],
+      "CN01|milk_tea_packaging": [],
+      "CN02|phone_case": [
+        "pending_review"
+      ],
+      "CN02|hanfu": [],
+      "CN02|milk_tea_packaging": [],
+      "CN03|phone_case": [
+        "pending_review"
+      ],
+      "CN03|hanfu": [
+        "pending_review"
+      ],
+      "CN03|milk_tea_packaging": [],
+      "CN04|phone_case": [
+        "pending"
+      ],
+      "CN04|hanfu": [
+        "pending"
+      ],
+      "CN04|milk_tea_packaging": [
+        "excluded"
+      ],
+      "CN05|phone_case": [
+        "pending_review"
+      ],
+      "CN05|hanfu": [
+        "pending_review"
+      ],
+      "CN05|milk_tea_packaging": [],
+      "CN06|phone_case": [
+        "pending"
+      ],
+      "CN06|hanfu": [
+        "pending"
+      ],
+      "CN06|milk_tea_packaging": [
+        "excluded"
+      ]
+    }
+  },
+  "candidate_assets": [
+    {
+      "key": "phone_zhu",
+      "color_name_id": "CN06",
+      "color_name": "朱砂",
+      "category": "phone_case",
+      "hex": "#BA3548",
+      "share": 0.22525951557093427,
+      "L": 43.42613932229561,
+      "a": 53.85073660183915,
+      "b": 20.273689846671683,
+      "C": 57.540632013905594,
+      "pair_dE00_min": 0.65,
+      "pair_dE00_max": 2.95,
+      "n_clusters": 5,
+      "shares": [
+        0.225,
+        0.215,
+        0.194,
+        0.188,
+        0.178
+      ],
+      "hexes": [
+        "#BA3548",
+        "#C33E51",
+        "#BE3A4C",
+        "#C03C4E",
+        "#BC384B"
+      ]
+    },
+    {
+      "key": "hanfu_yue",
+      "color_name_id": "CN04",
+      "color_name": "月白",
+      "category": "hanfu",
+      "hex": "#C1BBB2",
+      "share": 0.40541666666666665,
+      "L": 76.09840932192377,
+      "a": 0.450060054900382,
+      "b": 5.115178761735455,
+      "C": 5.134939903983921,
+      "pair_dE00_min": 2.99,
+      "pair_dE00_max": 16.28,
+      "n_clusters": 5,
+      "shares": [
+        0.405,
+        0.206,
+        0.194,
+        0.134,
+        0.061
+      ],
+      "hexes": [
+        "#C1BBB2",
+        "#B7B0A7",
+        "#DCDBD8",
+        "#CDC9C3",
+        "#A49E95"
+      ]
+    },
+    {
+      "key": "phone_zhuqing",
+      "color_name_id": "CN02",
+      "color_name": "竹青",
+      "category": "phone_case",
+      "hex": "#CDE8E1",
+      "share": 0.6747058823529412,
+      "L": 89.9157143994528,
+      "a": -10.125388390686181,
+      "b": 0.38527559038362724,
+      "C": 10.132715694362886,
+      "pair_dE00_min": 0.91,
+      "pair_dE00_max": 13.27,
+      "n_clusters": 5,
+      "shares": [
+        0.675,
+        0.246,
+        0.05,
+        0.015,
+        0.014
+      ],
+      "hexes": [
+        "#CDE8E1",
+        "#FFFFFF",
+        "#CDE9E0",
+        "#EFF8F5",
+        "#DEEFEA"
+      ]
+    },
+    {
+      "key": "phone_yanzhi",
+      "color_name_id": "CN05",
+      "color_name": "胭脂",
+      "category": "phone_case",
+      "hex": "#4E232D",
+      "share": 0.3468421052631579,
+      "L": 20.148461581424304,
+      "a": 21.17012253759813,
+      "b": 2.9123789150146075,
+      "C": 21.36951190836005,
+      "pair_dE00_min": 0.65,
+      "pair_dE00_max": 2.24,
+      "n_clusters": 5,
+      "shares": [
+        0.347,
+        0.22,
+        0.159,
+        0.155,
+        0.12
+      ],
+      "hexes": [
+        "#4E232D",
+        "#4F262E",
+        "#572832",
+        "#53252F",
+        "#51262F"
+      ]
+    }
+  ],
+  "formal_cases": {
+    "count": 9,
+    "T0_cases": 3,
+    "T0_target": 6,
+    "T1_covered_cells": 8,
+    "T1_target": 18,
+    "T2_cases": 9,
+    "T2_target": 36,
+    "cells_with_two_cases": 1,
+    "cells_target": 18,
+    "category_counts": {
+      "phone_case": 4,
+      "hanfu": 5,
+      "milk_tea_packaging": 0
+    },
+    "first_tier_counts": {
+      "T0": 3,
+      "T1": 5,
+      "T2": 1
+    },
+    "cells": [
+      {
+        "color_name_id": "CN02",
+        "category": "phone_case",
+        "tier": "T1",
+        "case_id": "CASE-0001"
+      },
+      {
+        "color_name_id": "CN05",
+        "category": "phone_case",
+        "tier": "T1",
+        "case_id": "CASE-0002"
+      },
+      {
+        "color_name_id": "CN06",
+        "category": "phone_case",
+        "tier": "T0",
+        "case_id": "CASE-0003"
+      },
+      {
+        "color_name_id": "CN04",
+        "category": "hanfu",
+        "tier": "T0",
+        "case_id": "CASE-0004"
+      },
+      {
+        "color_name_id": "CN06",
+        "category": "hanfu",
+        "tier": "T0",
+        "case_id": "CASE-0005"
+      },
+      {
+        "color_name_id": "CN01",
+        "category": "phone_case",
+        "tier": "T1",
+        "case_id": "CASE-0006"
+      },
+      {
+        "color_name_id": "CN03",
+        "category": "hanfu",
+        "tier": "T1",
+        "case_id": "CASE-0007"
+      },
+      {
+        "color_name_id": "CN05",
+        "category": "hanfu",
+        "tier": "T1",
+        "case_id": "CASE-0008"
+      },
+      {
+        "color_name_id": "CN05",
+        "category": "hanfu",
+        "tier": "T2",
+        "case_id": "CASE-0009"
+      }
+    ]
+  },
+  "formal_assets": [
+    {
+      "key": "phone_zhuqing",
+      "case_id": "CASE-0001",
+      "color_name_id": "CN02",
+      "color_name": "竹青",
+      "category": "phone_case",
+      "tier": "T1",
+      "brand": "猿气",
+      "product_name": "iPhone 14系列 MagSafe磁吸 水墨系列 苹果保护壳",
+      "hex": "#CDE8E1",
+      "share": 0.9872222222222222,
+      "L": 89.91822140044316,
+      "a": -10.186110302297495,
+      "b": 0.396505558018018,
+      "C": 10.1938245888435,
+      "pair_dE00_min": 0.3,
+      "pair_dE00_max": 1.78,
+      "n_clusters": 5,
+      "shares": [
+        0.987,
+        0.006,
+        0.003,
+        0.002,
+        0.001
+      ],
+      "hexes": [
+        "#CDE8E1",
+        "#CDE8DF",
+        "#CEE7E1",
+        "#CEE8DF",
+        "#CBE9E1"
+      ]
+    },
+    {
+      "key": "phone_yanzhi",
+      "case_id": "CASE-0002",
+      "color_name_id": "CN05",
+      "color_name": "胭脂",
+      "category": "phone_case",
+      "tier": "T1",
+      "brand": "乐物",
+      "product_name": "iPhone 18 Pro/17 Pro Qsoft系列肤感硅胶旋转支点磁吸保护壳",
+      "hex": "#4C222C",
+      "share": 0.3881,
+      "L": 19.50165067326877,
+      "a": 21.107782607457864,
+      "b": 2.7130221092956215,
+      "C": 21.28142325055417,
+      "pair_dE00_min": 0.34,
+      "pair_dE00_max": 0.92,
+      "n_clusters": 5,
+      "shares": [
+        0.388,
+        0.201,
+        0.184,
+        0.174,
+        0.053
+      ],
+      "hexes": [
+        "#4C222C",
+        "#4C232B",
+        "#4D232D",
+        "#4B212B",
+        "#4D222B"
+      ]
+    },
+    {
+      "key": "phone_zhu",
+      "case_id": "CASE-0003",
+      "color_name_id": "CN06",
+      "color_name": "朱砂",
+      "category": "phone_case",
+      "tier": "T0",
+      "brand": "图拉斯",
+      "product_name": "iPhone 17 Pro Max 旋转支点 Q3Mono系列硅胶保护壳",
+      "hex": "#B13042",
+      "share": 0.38755555555555554,
+      "L": 41.05566454962071,
+      "a": 52.61926186988279,
+      "b": 20.548914667807942,
+      "C": 56.48933185793715,
+      "pair_dE00_min": 0.66,
+      "pair_dE00_max": 2.74,
+      "n_clusters": 5,
+      "shares": [
+        0.388,
+        0.184,
+        0.183,
+        0.139,
+        0.106
+      ],
+      "hexes": [
+        "#B13042",
+        "#AE2F40",
+        "#B33244",
+        "#B83446",
+        "#AD2E41"
+      ]
+    },
+    {
+      "key": "cand02",
+      "case_id": "CASE-0004",
+      "color_name_id": "CN04",
+      "color_name": "月白",
+      "category": "hanfu",
+      "tier": "T0",
+      "brand": "钟灵记",
+      "product_name": "星辰 女士立领衬衣 ZLJ812",
+      "hex": "#E6E2DF",
+      "share": 0.2537878787878788,
+      "L": 90.12518829220261,
+      "a": 0.8536944012919535,
+      "b": 1.9597273648740763,
+      "C": 2.1375980621794914,
+      "pair_dE00_min": 0.55,
+      "pair_dE00_max": 1.65,
+      "n_clusters": 5,
+      "shares": [
+        0.254,
+        0.199,
+        0.197,
+        0.195,
+        0.155
+      ],
+      "hexes": [
+        "#E6E2DF",
+        "#E3DFDC",
+        "#E9E5E4",
+        "#E9E5E2",
+        "#E6E2E1"
+      ]
+    },
+    {
+      "key": "cand04",
+      "case_id": "CASE-0005",
+      "color_name_id": "CN06",
+      "color_name": "朱砂",
+      "category": "hanfu",
+      "tier": "T0",
+      "brand": "斜塘衣庄",
+      "product_name": "Ming Dynasty Hanfu Feiyufu Ling Yun",
+      "hex": "#8B102D",
+      "share": 0.31899313501144166,
+      "L": 29.60385081428679,
+      "a": 49.738996077506435,
+      "b": 18.0281615313021,
+      "C": 52.90540935478074,
+      "pair_dE00_min": 3.12,
+      "pair_dE00_max": 15.03,
+      "n_clusters": 5,
+      "shares": [
+        0.319,
+        0.216,
+        0.182,
+        0.146,
+        0.137
+      ],
+      "hexes": [
+        "#8B102D",
+        "#A41C37",
+        "#831C34",
+        "#5D020F",
+        "#75041A"
+      ]
+    },
+    {
+      "key": "cand05",
+      "case_id": "CASE-0006",
+      "color_name_id": "CN01",
+      "color_name": "天青",
+      "category": "phone_case",
+      "tier": "T1",
+      "brand": "CASETIFY",
+      "product_name": "炫彩/纯色波漾手机壳 MagSafe（iPhone17 Pro Max）",
+      "hex": "#C5E0E7",
+      "share": 0.3457777777777778,
+      "L": 87.55353540532307,
+      "a": -7.47199866737017,
+      "b": -6.423285612684102,
+      "C": 9.853393433091778,
+      "pair_dE00_min": 0.89,
+      "pair_dE00_max": 4.65,
+      "n_clusters": 5,
+      "shares": [
+        0.346,
+        0.275,
+        0.158,
+        0.154,
+        0.067
+      ],
+      "hexes": [
+        "#C5E0E7",
+        "#C9E4EB",
+        "#CEE9F0",
+        "#C0DBE2",
+        "#B9D4DB"
+      ]
+    },
+    {
+      "key": "cand06",
+      "case_id": "CASE-0007",
+      "color_name_id": "CN03",
+      "color_name": "黛蓝",
+      "category": "hanfu",
+      "tier": "T1",
+      "brand": "花朝记",
+      "product_name": "宋制汉服 明前雨后 女士三裥裙 SLY20HZ022",
+      "hex": "#6A7D96",
+      "share": 0.34555555555555556,
+      "L": 51.77629131259222,
+      "a": -1.1051050815012804,
+      "b": -15.458119270787906,
+      "C": 15.497571055848216,
+      "pair_dE00_min": 1.19,
+      "pair_dE00_max": 3.44,
+      "n_clusters": 5,
+      "shares": [
+        0.346,
+        0.269,
+        0.144,
+        0.127,
+        0.116
+      ],
+      "hexes": [
+        "#6A7D96",
+        "#697E96",
+        "#657891",
+        "#637990",
+        "#687F93"
+      ]
+    },
+    {
+      "key": "cand07",
+      "case_id": "CASE-0008",
+      "color_name_id": "CN05",
+      "color_name": "胭脂",
+      "category": "hanfu",
+      "tier": "T1",
+      "brand": "镜水桐光",
+      "product_name": "明制汉服 重雪 女士方领半袖 CX001",
+      "hex": "#6B0924",
+      "share": 0.25515151515151513,
+      "L": 21.85115521473053,
+      "a": 41.55366855145411,
+      "b": 12.351753962282002,
+      "C": 43.350584725339694,
+      "pair_dE00_min": 0.67,
+      "pair_dE00_max": 1.88,
+      "n_clusters": 5,
+      "shares": [
+        0.255,
+        0.217,
+        0.211,
+        0.176,
+        0.142
+      ],
+      "hexes": [
+        "#6B0924",
+        "#6F0B27",
+        "#6F0724",
+        "#6C0E28",
+        "#6B0822"
+      ]
+    },
+    {
+      "key": "cand08",
+      "case_id": "CASE-0009",
+      "color_name_id": "CN05",
+      "color_name": "胭脂",
+      "category": "hanfu",
+      "tier": "T2",
+      "brand": "汉客丝路",
+      "product_name": "明制汉服 不折不扣系列 兔衔璎珞 女士马面裙",
+      "hex": "#A32430",
+      "share": 0.3572192513368984,
+      "L": 36.429087199862806,
+      "a": 51.2602119577461,
+      "b": 25.731045174920233,
+      "C": 57.35587167628823,
+      "pair_dE00_min": 2.76,
+      "pair_dE00_max": 13.26,
+      "n_clusters": 5,
+      "shares": [
+        0.357,
+        0.278,
+        0.195,
+        0.122,
+        0.048
+      ],
+      "hexes": [
+        "#A32430",
+        "#AF2937",
+        "#941B28",
+        "#BC2E3C",
+        "#7F1924"
+      ]
+    }
+  ],
+  "mbe": {
+    "rows": 257665,
+    "cells": 18,
+    "zero_cells": 18,
+    "title_hits_by_color": {
+      "天青": 22,
+      "竹青": 5,
+      "黛蓝": 0,
+      "月白": 4,
+      "胭脂": 6,
+      "朱砂": 110
+    }
+  },
+  "midterm_de": [
+    {
+      "name": "天青",
+      "reference_hex": "#228FBD",
+      "measured_hex": "#2E8FBB",
+      "ppt_deviation": 2.1,
+      "de76": 1.52,
+      "de00": 0.61
+    },
+    {
+      "name": "竹青",
+      "reference_hex": "#789262",
+      "measured_hex": "#7A9160",
+      "ppt_deviation": 1.4,
+      "de76": 1.34,
+      "de00": 0.9
+    },
+    {
+      "name": "黛蓝",
+      "reference_hex": "#415065",
+      "measured_hex": "#3F4E63",
+      "ppt_deviation": 3.4,
+      "de76": 0.85,
+      "de00": 0.68
+    },
+    {
+      "name": "月白",
+      "reference_hex": "#D6ECF0",
+      "measured_hex": "#DCEBEE",
+      "ppt_deviation": 1.8,
+      "de76": 2.4,
+      "de00": 2.36
+    },
+    {
+      "name": "胭脂",
+      "reference_hex": "#9D2933",
+      "measured_hex": "#A02C35",
+      "ppt_deviation": 1.6,
+      "de76": 1.03,
+      "de00": 0.86
+    },
+    {
+      "name": "朱砂",
+      "reference_hex": "#FF461F",
+      "measured_hex": "#F74A22",
+      "ppt_deviation": 2.9,
+      "de76": 4.64,
+      "de00": 1.28
+    }
+  ]
+}

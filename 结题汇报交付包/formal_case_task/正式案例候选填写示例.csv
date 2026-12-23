@@ -1,0 +1,2 @@
+﻿candidate_id,color_name_id,category,brand,product_name,color_variant_text,listing_title_raw,platform,product_url,source_type,evidence_level,source_field,title_main_image_match,snapshot_file,image_file,notes,submitted_by,submitted_at
+CAND-EXAMPLE-01,CN02,phone_case,猿气,iPhone 14系列 MagSafe磁吸 水墨系列 苹果保护壳,竹青,猿气 iPhone 14系列 MagSafe磁吸 水墨系列 苹果保护壳 竹青 iPhone 14 Pro,九机,https://www.9ji.com/product/191389,product_page,explicit_product_text,title,yes,CAND-EXAMPLE-01/snapshot.html,CAND-EXAMPLE-01/main.jpg,示例行：对应正式案例 CASE-0001；提交前删除或替换,示例,2026-12-24T18:00:00+08:00
