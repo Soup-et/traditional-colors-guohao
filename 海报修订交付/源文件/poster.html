@@ -64,11 +64,12 @@ li { font-size: 22.5pt; line-height: 1.46; margin-bottom: 6pt; text-align: justi
 .refband { background: #F7F4EE; border: 1pt solid #D8D2C6; padding: 8pt 10pt 6pt 10pt; }
 .rb-title { font-family: 'NSans'; font-size: 17.5pt; color: #1B2E5A; font-weight: 700; margin-bottom: 5pt; }
 .rb-row { display: flex; gap: 9pt; }
+.rb-row + .rb-row { margin-top: 5pt; }
 .rb-item { flex: 1; text-align: center; }
-.rb-img { height: 150pt; background: #EEE9DD; border: 0.6pt solid #D8D2C6; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.rb-img { height: 86pt; background: #EEE9DD; border: 0.6pt solid #D8D2C6; display: flex; align-items: center; justify-content: center; overflow: hidden; }
 .rb-img img { max-width: 100%; max-height: 100%; object-fit: contain; }
-.rb-cap { font-family: 'NSans'; font-size: 15pt; line-height: 1.28; color: #222; margin-top: 4pt; }
-.rb-cap span { color: #777; font-size: 12.5pt; }
+.rb-cap { font-family: 'NSans'; font-size: 12.5pt; line-height: 1.22; color: #222; margin-top: 2pt; }
+.rb-cap span { color: #777; font-size: 11pt; }
 
 
 /* classics band */
@@ -81,11 +82,22 @@ li { font-size: 22.5pt; line-height: 1.46; margin-bottom: 6pt; text-align: justi
 .cl-cap { font-family: 'NSans'; font-size: 11.5pt; line-height: 1.25; color: #222; margin-top: 4pt; }
 .cl-cap span { color: #777; font-size: 10.5pt; }
 
+/* product reference band (fig8) */
+.prodband { background: #F7F4EE; border: 1pt solid #D8D2C6; padding: 7pt 10pt 6pt 10pt; }
+.prodband .p-title { font-family: 'NSans'; font-size: 15.5pt; color: #1B2E5A; font-weight: 700; margin-bottom: 5pt; }
+.prod-row { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6pt; }
+.prod-item { text-align: center; }
+.prod-img { height: 98pt; background: #fff; border: 0.6pt solid #D8D2C6; overflow: hidden; }
+.prod-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.prod-cap { font-family: 'NSans'; font-size: 11.5pt; line-height: 1.22; color: #222; margin-top: 3pt; }
+.prod-cap b { color: #1B2E5A; font-weight: 700; }
+.prod-cap span { color: #777; font-size: 10pt; }
+
 /* footer */
-.footer { flex: none; background: #F7F4EE; border-top: 2.3pt solid #1B2E5A; padding: 6pt 26pt 5pt 26pt; }
-.footer .line { font-family: 'NSans'; font-size: 14.5pt; line-height: 1.38; color: #222; text-align: justify; margin-bottom: 4pt; }
+.footer { flex: none; background: #F7F4EE; border-top: 2.3pt solid #1B2E5A; padding: 5pt 26pt 4pt 26pt; }
+.footer .line { font-family: 'NSans'; font-size: 14.5pt; line-height: 1.36; color: #222; text-align: justify; margin-bottom: 3pt; }
 .footer .line b { color: #1B2E5A; }
-.footer .bottom { display: flex; justify-content: space-between; font-family: 'NSans'; font-size: 16pt; color: #1B2E5A; margin-top: 3pt; }
+.footer .bottom { display: flex; justify-content: space-between; font-family: 'NSans'; font-size: 16pt; color: #1B2E5A; margin-top: 2pt; }
 </style>
 </head>
 <body>
@@ -103,7 +115,7 @@ li { font-size: 22.5pt; line-height: 1.46; margin-bottom: 6pt; text-align: justi
     <div class="col">
       <section>
         <div class="sec-head"><span class="num">1.</span><span class="title">研究背景与目的</span></div>
-        <p>传统色名近年频繁出现在彩妆、茶饮包装、汉服和数码配件的宣传中。COLORO《以色彩见中国》的消费者调查显示，使用传统色包装后，53.24% 的受访者购买意愿有所提高，51.18% 愿意接受更高价格；服装、美妆与家居是受访者最希望采用传统色的三个品类。与这种传播热度不相对应的是，同一个色名在不同设计稿中往往对应不同的 RGB 值，生产环节也难以据此定色。本课题以六个常见传统色名为对象，查考其典籍出处，采集对应的产品图像，提取主色并给出色值，使色名、文献与可交付的色值之间形成可核查的对应关系。</p>
+        <p>传统色名近年频繁出现在彩妆、茶饮包装、汉服和数码配件的宣传中。COLORO《以色彩见中国》报告指出，采用传统色的包装有助于提升消费者的购买意愿，并可能带来一定的产品溢价，服装、美妆与家居是公众较为关注的品类；但该报告公开转载版本仅有定性结论，未公开可核查的分品类比例数据，故本文不引用具体百分比。与这种传播热度不相对应的是，同一个色名在不同设计稿中往往对应不同的 RGB 值，生产环节也难以据此定色。本课题以六个常见传统色名为对象，查考其典籍出处，采集对应的产品图像，提取主色并给出色值，使色名、文献与可交付的色值之间形成可核查的对应关系。</p>
       </section>
 
       <section>
@@ -115,7 +127,7 @@ li { font-size: 22.5pt; line-height: 1.46; margin-bottom: 6pt; text-align: justi
       <section>
         <div class="sec-head"><span class="num">3.</span><span class="title">研究设计与方法</span></div>
         <p>研究分四步推进，每步留有一项可核查的产出：</p>
-        <p>① 色名考据：依据 GB/T 31430—2015 与《中国传统色应用色卡》（216 色），摘录典籍原文，建色名考据表。<br>
+        <p>① 色名考据：依据 GB/T 31430—2015 与六色典籍原文，摘录色名、色值与工艺，建色名考据表；《中国传统色应用色卡》（216 色）为实体出版物，本次不采用其作为标准值。<br>
         ② 案例采集：采集彩妆、酒类、数码、汉服、茶饮、文创六品类零售/品牌页面图，核对标题与主图，建色彩应用分析表。<br>
         ③ 取色量化：用 Pillow、NumPy 与 scikit-learn 做主色聚类（k=5），输出 RGB、HSV、Lab 及各主色面积占比。<br>
         ④ 设计转化：以参考值 / 实测值双口径生成六色标准色卡与 A0 成品海报。</p>
@@ -152,16 +164,25 @@ li { font-size: 22.5pt; line-height: 1.46; margin-bottom: 6pt; text-align: justi
 
       <section>
         <div class="refband">
-          <div class="rb-title">文化参照与品牌公开产品图（非正式案例，仅作语境与产品参照）</div>
+          <div class="rb-title">文化参照、品牌公开产品图与六色商品照片参照（非正式案例）</div>
+          <div class="rb-row">
+            <div class="rb-item"><div class="rb-img"><img src="../素材/海报图件/prod_01_天青_青瓷茶杯.jpg"></div><div class="rb-cap">天青 · 青瓷茶杯</div></div>
+            <div class="rb-item"><div class="rb-img"><img src="../素材/海报图件/prod_03_月白_折叠伞.jpg"></div><div class="rb-cap">月白 · 折叠伞</div></div>
+            <div class="rb-item"><div class="rb-img"><img src="../素材/海报图件/prod_05_石绿_国画颜料.jpg"></div><div class="rb-cap">石绿 · 国画颜料</div></div>
+            <div class="rb-item"><div class="rb-img"><img src="../素材/海报图件/prod_08_缃叶_餐盘杯.jpg"></div><div class="rb-cap">缃叶 · 餐盘杯</div></div>
+            <div class="rb-item"><div class="rb-img"><img src="../素材/海报图件/prod_10_胭脂_腮红.jpg"></div><div class="rb-cap">胭脂 · 腮红 02#胭脂红</div></div>
+            <div class="rb-item"><div class="rb-img"><img src="../素材/海报图件/prod_11_齐紫_马面裙.jpg"></div><div class="rb-cap">齐紫 · 马面裙</div></div>
+          </div>
           <div class="rb-row">
             <div class="rb-item"><div class="rb-img"><img src="../素材/海报图件/ref_ru.jpg"></div><div class="rb-cap">故宫 · 汝窑天青釉圆洗<br><span>故宫博物院 故00145442</span></div></div>
-            <div class="rb-item"><div class="rb-img"><img src="../素材/海报图件/ref_dunhuang.jpg"></div><div class="rb-cap">敦煌 · 莫高窟第220窟药师经变<br><span>数字敦煌</span></div></div>
+            <div class="rb-item"><div class="rb-img"><img src="../素材/海报图件/ref_dunhuang.jpg"></div><div class="rb-cap">敦煌 · 莫高窟220窟<br><span>药师经变 · 数字敦煌</span></div></div>
             <div class="rb-item"><div class="rb-img"><img src="../素材/海报图件/ref_mt2024.jpg"></div><div class="rb-cap">茅台甲辰龙年（缃叶基调）<br><span>茅台集团官网《回眸2024》</span></div></div>
             <div class="rb-item"><div class="rb-img"><img src="../素材/海报图件/ref_qizi.jpg"></div><div class="rb-cap">茅台丙午马年（齐紫）<br><span>茅台集团官网 2026-01-05</span></div></div>
             <div class="rb-item"><div class="rb-img"><img src="../素材/海报图件/ref_gg.jpg"></div><div class="rb-cap">故宫淘宝彩妆（口红）<br><span>公开报道图</span></div></div>
+            <div class="rb-item"><div class="rb-img"><img src="../素材/海报图件/prod_06_石绿_贝雷帽.jpg"></div><div class="rb-cap">石绿 · 贝雷帽</div></div>
           </div>
         </div>
-        <div class="figcap">图 6　文化参照与品牌公开产品图：仅作文化语境与产品参照，不作参考色、不进入正式案例统计。</div>
+        <div class="figcap">图 6　文化参照、品牌公开产品图与六色商品照片参照：仅作文化语境与产品参照，不作参考色、不进入正式案例统计与取色分析。</div>
       </section>
 
       <section>
@@ -189,7 +210,7 @@ li { font-size: 22.5pt; line-height: 1.46; margin-bottom: 6pt; text-align: justi
 
       <section>
         <div class="sec-head"><span class="num">6.</span><span class="title">结果 II · 色值与产品</span></div>
-        <p>六色参考值换算至 HSV 后分布分散：天青饱和度约 82%，月白仅约 11%，可见月白是极淡的蓝而非白色；胭脂与齐紫分处色相两端，石绿、缃叶居中。叠加同名正式案例实测主簇后，胭脂三条实测（CASE-0002/0008/0009）饱和度 55%–92%，明度差异明显；天青、月白实测饱和度低于参考值，说明参考值与实测值需双口径并列，不能直接等同。产品方面：胭脂见故宫彩妆色号与汉服案例；缃叶用于茅台甲辰龙年生肖酒（缃叶色基调的柘黄瓶身，2024 年度色）；石绿为 CASETiFY「只此青绿」主色；天青见于 CASETiFY 天青色手机壳（CASE-0006）与马面裙；月白用于「凝玉白霜」与汉服襦裙（CASE-0004）；齐紫用于茅台丙午马年瓶身（2026 年度色）。除 CASE 编号外，产品为品牌公开资料参照，不进入正式案例统计。</p>
+        <p>六色参考值换算至 HSV 后分布分散：天青饱和度约 82%，月白仅约 11%，可见月白是极淡的蓝而非白色；胭脂与齐紫分处色相两端，石绿、缃叶居中。叠加同名正式案例实测主簇后，胭脂三条实测（CASE-0002/0008/0009）饱和度 55%–92%，明度差异明显；天青、月白实测饱和度低于参考值，说明参考值与实测值需双口径并列，不能直接等同。产品方面：胭脂见故宫彩妆色号与汉服案例；缃叶用于茅台甲辰龙年生肖酒（缃叶色基调的柘黄瓶身，2024 年度色）；石绿为 CASETiFY「只此青绿」主色；天青见于 CASETiFY 天青色手机壳（CASE-0006）与马面裙；月白用于「凝玉白霜」与汉服襦裙（CASE-0004）；齐紫用于茅台丙午马年瓶身（2026 年度色）；六色在服饰、配饰、彩妆、茶具、伞具等零售商品中的使用另见 图 6 六色商品照片参照（仅作产品参照）。除 CASE 编号外，产品为品牌公开资料参照，不进入正式案例统计。</p>
         <div class="fig f640"><img src="../素材/海报图件/fig3_hsv.png" alt="HSV 分布"></div>
         <div class="figcap">图 3　六色参考值（大圆）与同名正式案例实测主簇（菱形，5 条）的色相—饱和度分布。</div>
       </section>
@@ -215,8 +236,8 @@ li { font-size: 22.5pt; line-height: 1.46; margin-bottom: 6pt; text-align: justi
   </div>
 
   <div class="footer">
-    <div class="line"><b>致谢与数据来源</b>　感谢专业导论课程任课教师及国豪书院（未来技术学院）的支持。商品图来源：九机（CASE-0001/0002/0003）、什么值得买（CASE-0004/0007/0008/0009）、Jianxi Hanfu（CASE-0005）、京东 CASETiFY 官方旗舰店（CASE-0006）；品牌公开图：茅台集团官网、故宫淘宝公开报道；文化参照图：故宫博物院、数字敦煌。色值均为参考值或 ROI 主簇实测，不作 ΔE 比较。</div>
-    <div class="line"><b>参考文献</b>　[1] GB/T 31430—2015《中国传统色色名及色度特性》　[2]《古今注》《说文》《齐民要术》《本草纲目》《天工开物·彰施》《韩非子》；识典古籍、汉典校本；国家标准全文公开系统　[3] COLORO《以色彩见中国——中国传统色彩风格影响力报告》、《中国传统色应用色卡》（216 色）　[4] 故宫博物院藏品页（故00145442）、故宫名画记《千里江山图》、数字敦煌第220窟　[5] 茅台集团 2024「缃叶」、2026「齐紫」年度色发布（moutai.com.cn / moutaichina.com）　[6] 本项目《结题研究报告》《正式案例数据集》（protocol v1.0.2，RUN-BASE-001）</div>
+    <div class="line"><b>致谢与数据来源</b>　感谢专业导论课程任课教师及国豪书院（未来技术学院）的支持。商品图来源：九机（CASE-0001/0002/0003）、什么值得买（CASE-0004/0007/0008/0009）、Jianxi Hanfu（CASE-0005）、京东 CASETiFY 官方旗舰店（CASE-0006）；图 6 六色商品照片参照：淘宝/天猫等零售页面截图与品牌商品图（小组补充采集，2026-12-23）；品牌公开图：茅台集团官网、故宫淘宝公开报道；文化参照图：故宫博物院、数字敦煌。色值均为参考值或 ROI 主簇实测，不作 ΔE 比较。</div>
+    <div class="line"><b>参考文献</b>　[1] GB/T 31430—2015《中国传统色色名及色度特性》　[2]《古今注》《说文》《齐民要术》《本草纲目》《天工开物·彰施》《韩非子》；识典古籍、汉典校本；国家标准全文公开系统　[3] COLORO《以色彩见中国——中国传统色彩风格影响力报告》（公开转载版仅有定性结论，无分品类比例数据）　[4] 故宫博物院藏品页（故00145442）、故宫名画记《千里江山图》、数字敦煌第220窟　[5] 茅台集团 2024「缃叶」、2026「齐紫」年度色发布（moutai.com.cn / moutaichina.com）　[6] 本项目《结题研究报告》《正式案例数据集》（protocol v1.0.2，RUN-BASE-001）</div>
     <div class="bottom"><span>A0 · 841 × 1189 mm · PDF 展示</span><span>第四届「研学济豪」课题优秀成果展</span></div>
   </div>
 </div>
