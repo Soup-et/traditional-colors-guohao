@@ -13,14 +13,18 @@ body { width: 841mm; height: 1189mm; font-family: 'NSerif', serif; color: #1a1a1
 .page { width: 841mm; height: 1189mm; border: 2.3pt solid #1B2E5A; display: flex; flex-direction: column; overflow: hidden; background: #fff; }
 
 /* header */
-.header { height: 292pt; background: #1B2E5A; color: #fff; padding: 18pt 30pt 0 30pt; position: relative; flex: none; }
-.header .top { display: flex; justify-content: space-between; font-family: 'NSans'; font-size: 24pt; color: #B9CBE8; letter-spacing: 1pt; }
+.header { height: 292pt; background: #fff; color: #102334; padding: 18pt 30pt 0 30pt; position: relative; flex: none; overflow: hidden; }
+.header .hdr-left { position: absolute; left: -3.05pt; top: -25.15pt; width: 1613.3pt; height: 345pt; }
+.header .hdr-right { position: absolute; left: 1152.75pt; top: -9.75pt; width: 1230pt; height: 367.5pt; }
+.header .top, .header h1, .header .en-sub, .header .meta { position: relative; z-index: 2; }
+.header .top { display: flex; justify-content: space-between; font-family: 'NSans'; font-size: 24pt; color: #102334; letter-spacing: 1pt; }
 .header .top .en { font-family: 'Times New Roman', serif; font-size: 23pt; }
-.header h1 { margin: 8pt 0 0 0; font-size: 110pt; line-height: 1.12; font-weight: 900; letter-spacing: 2pt; white-space: nowrap; }
+.header h1 { margin: 8pt 0 0 0; font-size: 110pt; line-height: 1.12; font-weight: 900; letter-spacing: 2pt; white-space: nowrap; color: #0D263B; }
+.header h1 .r { color: #8A2830; }
 .header h1 .q { font-weight: 400; }
-.header .en-sub { text-align: center; font-family: 'Times New Roman', serif; color: #C8A45C; font-size: 24pt; letter-spacing: 2.2pt; margin-top: 2pt; }
-.header .meta { text-align: center; font-family: 'NSans'; color: #B9CBE8; font-size: 25pt; margin-top: 8pt; letter-spacing: .5pt; }
-.header .goldline { position: absolute; left: 45pt; right: 45pt; bottom: 0; height: 16.5pt; background: #C8A45C; }
+.header .en-sub { text-align: left; font-family: 'Times New Roman', serif; color: #0B1C2A; font-size: 24pt; letter-spacing: 2.2pt; margin-top: 8pt; }
+.header .meta { text-align: left; font-family: 'NSans'; color: #102334; font-size: 25pt; margin-top: 8pt; letter-spacing: .5pt; }
+.header .goldline { position: absolute; left: 30pt; right: 30pt; bottom: 0; height: 3.4pt; background: #C8A45C; z-index: 2; }
 
 /* main */
 .main { flex: 1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 25.5pt; padding: 18pt 62pt 8pt 62pt; align-items: start; }
@@ -103,10 +107,12 @@ li { font-size: 22.5pt; line-height: 1.46; margin-bottom: 6pt; text-align: justi
 <body>
 <div class="page">
   <div class="header">
+    <img class="hdr-left" src="../素材/海报图件/header_left.png" alt="">
+    <img class="hdr-right" src="../素材/海报图件/header_right.png" alt="">
     <div class="top"><span>专业导论 · 小组课题结题海报</span><span class="en">GUOHAO COLLEGE, TONGJI UNIVERSITY &nbsp;|&nbsp; 2026</span></div>
-    <h1>传统色彩里的<span class="q">「</span>中国浪漫<span class="q">」</span></h1>
+    <h1>传统色彩里的<span class="r"><span class="q">「</span>中国浪漫<span class="q">」</span></span></h1>
     <div class="en-sub">CHINESE TRADITIONAL COLOR NAMES IN MODERN GUOCHAO DESIGN</div>
-    <div class="meta">国豪书院（未来技术学院） · 同济大学 &nbsp;|&nbsp; 柴思宇、冯晨轩、史航、索若朴、王韶仪 &nbsp;|&nbsp; 指导教师：林瑞、蔡鑫</div>
+    <div class="meta">国豪书院 · 同济大学 &nbsp;|&nbsp; 索若朴、柴思宇、冯晨轩、史航、王韶仪 &nbsp;|&nbsp; 指导教师：林瑞、蔡鑫</div>
     <div class="goldline"></div>
   </div>
 
@@ -238,7 +244,7 @@ li { font-size: 22.5pt; line-height: 1.46; margin-bottom: 6pt; text-align: justi
   <div class="footer">
     <div class="line"><b>致谢与数据来源</b>　感谢专业导论课程任课教师及国豪书院（未来技术学院）的支持。商品图来源：九机（CASE-0001/0002/0003）、什么值得买（CASE-0004/0007/0008/0009）、Jianxi Hanfu（CASE-0005）、京东 CASETiFY 官方旗舰店（CASE-0006）；图 6 六色商品照片参照：淘宝/天猫等零售页面截图与品牌商品图（小组补充采集，2026-12-23）；品牌公开图：茅台集团官网、故宫淘宝公开报道；文化参照图：故宫博物院、数字敦煌。色值均为参考值或 ROI 主簇实测，不作 ΔE 比较。</div>
     <div class="line"><b>参考文献</b>　[1] GB/T 31430—2015《中国传统色色名及色度特性》　[2]《古今注》《说文》《齐民要术》《本草纲目》《天工开物·彰施》《韩非子》；识典古籍、汉典校本；国家标准全文公开系统　[3] COLORO《以色彩见中国——中国传统色彩风格影响力报告》（公开转载版仅有定性结论，无分品类比例数据）　[4] 故宫博物院藏品页（故00145442）、故宫名画记《千里江山图》、数字敦煌第220窟　[5] 茅台集团 2024「缃叶」、2026「齐紫」年度色发布（moutai.com.cn / moutaichina.com）　[6] 本项目《结题研究报告》《正式案例数据集》（protocol v1.0.2，RUN-BASE-001）</div>
-    <div class="bottom"><span>A0 · 841 × 1189 mm · PDF 展示</span><span>第四届「研学济豪」课题优秀成果展</span></div>
+    <div class="bottom"><span>A0 · 841 × 1189 mm · 海报展示</span></div>
   </div>
 </div>
 </body>
